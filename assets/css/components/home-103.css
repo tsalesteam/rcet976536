@@ -1,0 +1,232 @@
+.home-103 {
+    padding: 80px 0;
+    background: var(--light, #f7f8f8);
+}
+
+.home-103 * {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.home-103-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    margin-bottom: 55px;
+}
+
+.home-103-left {
+    flex: 1;
+}
+
+.home-103-right {
+    width: 360px;
+}
+
+.home-103-tag {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 10px 22px;
+    background: var(--bg, #e8f3f2);
+    border-radius: 40px;
+    color: var(--primary, #0a3232);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+}
+
+.home-103-left h2 {
+    margin: 0 0 22px;
+    color: var(--text, #111111);
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.08;
+}
+
+.home-103-left p {
+    max-width: 540px;
+    color: var(--text, #666666);
+    line-height: 1.8;
+}
+
+.home-103-right p {
+    margin-bottom: 25px;
+    color: var(--text, #666666);
+    line-height: 1.8;
+}
+
+.home-103-btn {
+    display: inline-block;
+    padding: 15px 32px;
+    background: var(--primary, #0a3232);
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.home-103-btn:hover {
+    background: var(--secondary, #145050);
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(10, 50, 50, .25);
+}
+
+.home-103-cards {
+    margin-top: 20px;
+}
+
+.home-103-card {
+    margin-bottom: 30px;
+    padding: 18px;
+    background: #fff;
+    border-radius: 26px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .07);
+    transition: all .35s ease;
+}
+
+.home-103-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 50px rgba(0, 0, 0, .12);
+}
+
+.home-103-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.home-103-label span {
+    display: inline-block;
+    padding: 7px 14px;
+    background: var(--bg, #eef5f4);
+    border-radius: 30px;
+    color: var(--primary, #0a3232);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.home-103-card h3 {
+    margin: 0 0 12px;
+    color: var(--text, #111111);
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.home-103-card p {
+    min-height: 55px;
+    margin: 0;
+    color: var(--text, #777777);
+    line-height: 1.8;
+}
+
+.home-103-image {
+    overflow: hidden;
+    margin: 18px 0;
+    border-radius: 18px;
+}
+
+.home-103-image img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.home-103-card:hover .home-103-image img {
+    transform: scale(1.06);
+}
+
+.home-103-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.home-103-bottom a {
+    color: var(--text, #111111);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color .35s ease;
+}
+
+.home-103-bottom a:hover {
+    color: var(--primary, #0a3232);
+}
+
+.home-103-bottom span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: var(--primary, #0a3232);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 18px;
+    transition: transform .35s ease;
+}
+
+.home-103-card:hover .home-103-bottom span {
+    transform: translateX(4px);
+}
+
+@media(max-width:991px) {
+
+    .home-103 {
+        padding: 70px 0;
+    }
+
+    .home-103-top {
+        display: block;
+    }
+
+    .home-103-right {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .home-103-left h2 {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-103 {
+        padding: 60px 0;
+    }
+
+    .home-103-left h2 {
+        font-size: 30px;
+    }
+
+    .home-103-left p,
+    .home-103-right p,
+    .home-103-card p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .home-103-card {
+        margin-bottom: 25px;
+    }
+
+    .home-103-image img {
+        height: 240px;
+    }
+
+    .home-103-btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}

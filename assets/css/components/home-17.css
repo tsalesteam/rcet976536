@@ -1,0 +1,125 @@
+.home-17 {
+    padding: 80px 0;
+    background: var(--text, #0e061a);
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+}
+
+.home-17 .home-17-skills-section {
+    padding: 0;
+    background: transparent;
+}
+
+.home-17 .home-17-section-title {
+    margin-bottom: 16px;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+    text-align: center;
+}
+
+.home-17 .home-17-section-title span {
+    color: var(--primary, #c18eff);
+}
+
+.home-17 .home-17-section-subtitle {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    color: rgba(255, 255, 255, .75);
+    font-size: 16px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.home-17 .home-17-skills-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.home-17 .home-17-skill-box {
+    height: 100%;
+    padding: 35px 20px;
+    margin: 12px 0;
+    text-align: center;
+    background: rgba(255, 255, 255, .04);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .25);
+    transition: .35s ease;
+}
+
+.home-17 .home-17-skill-box:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary, #c18eff);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, .35);
+}
+
+.home-17 .home-17-skill-box img {
+    width: auto;
+    height: 52px;
+    margin-bottom: 22px;
+    filter: brightness(0) invert(1);
+    transition: .35s ease;
+}
+
+.home-17 .home-17-skill-box:hover img {
+    transform: scale(1.12);
+}
+
+.home-17 .home-17-percentage {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+}
+
+.home-17 .home-17-label {
+    color: var(--primary, #c18eff);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 26px;
+}
+
+@media(max-width:991px) {
+
+    .home-17 {
+        padding: 70px 0;
+    }
+
+    .home-17 .home-17-section-title {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-17 {
+        padding: 60px 0;
+    }
+
+    .home-17 .home-17-section-title {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .home-17 .home-17-section-subtitle {
+        margin-bottom: 40px;
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .home-17 .home-17-skill-box {
+        padding: 30px 20px;
+    }
+
+    .home-17 .home-17-percentage {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+}

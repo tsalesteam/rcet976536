@@ -1,0 +1,185 @@
+/* about-48 */
+
+.about-48 {
+    padding: 80px 0;
+    background: var(--text, #0e0e0e);
+    color: #fff;
+}
+
+.about-48 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.about-48-row {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.about-48-img-wrap {
+    padding: 0;
+}
+
+.about-48-img-box {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.about-48-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform .6s ease;
+}
+
+.about-48-img:hover {
+    transform: scale(1.06);
+}
+
+.about-48-text-overlay {
+    position: absolute;
+    left: 40px;
+    bottom: 110px;
+    max-width: 360px;
+    color: #fff;
+    pointer-events: none;
+}
+
+.about-48-text-overlay h4 {
+    margin: 0 0 10px;
+    color: #ccc;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about-48-text-overlay h2 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-48-text-overlay p {
+    margin: 0;
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-48-menu-wrap {
+    padding: 40px 50px;
+}
+
+.about-48-menu-title {
+    margin: 0 0 25px;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.about-48-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.about-48-tabs li a {
+    padding: 10px 20px;
+    border: none !important;
+    background: transparent;
+    color: #aaa;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all .3s ease;
+}
+
+.about-48-tabs li.active a,
+.about-48-tabs li a:hover {
+    color: #fff;
+    border-bottom: 2px solid var(--primary, #fff) !important;
+    background: transparent;
+}
+
+.about-48-menu-item {
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px dotted rgba(255, 255, 255, .18);
+}
+
+.about-48-menu-item h4 {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about-48-menu-item p {
+    margin-top: 6px;
+    color: #bbb;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-48-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #fff;
+    color: #000;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.about-48-btn:hover {
+    background: var(--primary, #e50914);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media(max-width:991px) {
+
+    .about-48 {
+        padding: 70px 0;
+    }
+
+    .about-48-text-overlay h2 {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .about-48 {
+        padding: 60px 0;
+    }
+
+    .about-48-menu-wrap {
+        padding: 30px 20px;
+    }
+
+    .about-48-text-overlay {
+        left: 20px;
+        right: 20px;
+        bottom: 30px;
+        max-width: none;
+    }
+
+    .about-48-text-overlay h2 {
+        font-size: 30px;
+    }
+
+}

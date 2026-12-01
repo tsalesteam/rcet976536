@@ -1,0 +1,248 @@
+.contact-24 {
+    padding: 85px 0;
+    background: var(--bg, #f5f3ef);
+}
+
+.contact-24 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.contact-24-container {
+    max-width: 1100px;
+}
+
+.contact-24 .row {
+    display: flex;
+    align-items: stretch;
+    margin: 0;
+}
+
+.contact-24-left,
+.contact-24-right {
+    width: 50%;
+    padding: 55px;
+}
+
+.contact-24-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #fff;
+    border-radius: 24px 0 0 24px;
+}
+
+.contact-24-right {
+    display: flex;
+    align-items: center;
+    background: #eeeae4;
+    border-radius: 0 24px 24px 0;
+}
+
+.contact-24-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary, #b58b43);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-24-title {
+    max-width: 480px;
+    margin: 0 0 18px;
+    color: var(--text, #171717);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.contact-24-desc {
+    max-width: 480px;
+    margin: 0 0 32px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact-24-info-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.contact-24-icon {
+    flex: 0 0 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(181,139,67,.12);
+    color: var(--primary, #b58b43);
+    font-size: 18px;
+}
+
+.contact-24-info-box h4 {
+    margin: 0 0 3px;
+    color: #222;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-24-info-box p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.contact-24-social {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.contact-24-social span {
+    margin-right: 8px;
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-24-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    color: #555;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.contact-24-social a:hover {
+    border-color: var(--primary, #b58b43);
+    background: var(--primary, #b58b43);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.contact-24-form-box {
+    width: 100%;
+    padding: 38px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.07);
+}
+
+.contact-24-form-title {
+    margin: 0 0 24px;
+    color: #171717;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.contact-24-input {
+    height: 52px;
+    margin-bottom: 15px;
+    padding: 13px 15px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-shadow: none;
+    font-size: 13px;
+    transition: .25s;
+}
+
+.contact-24-input:focus {
+    border-color: var(--primary, #b58b43);
+    box-shadow: 0 0 0 3px rgba(181,139,67,.1);
+}
+
+.contact-24-textarea {
+    height: 125px;
+    resize: none;
+}
+
+.contact-24-privacy {
+    margin: 0 0 20px;
+    color: #888;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.contact-24-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 24px;
+    border: 0;
+    border-radius: 30px;
+    background: var(--primary, #b58b43);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.contact-24-btn:hover {
+    background: var(--secondary, #987333);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.contact-24-btn i {
+    font-size: 17px;
+}
+
+@media (max-width: 991px) {
+    .contact-24 {
+        padding: 65px 0;
+    }
+
+    .contact-24-left,
+    .contact-24-right {
+        padding: 40px 30px;
+    }
+
+    .contact-24-title {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-24 {
+        padding: 55px 0;
+    }
+
+    .contact-24 .row {
+        display: block;
+    }
+
+    .contact-24-left,
+    .contact-24-right {
+        width: 100%;
+        padding: 38px 25px;
+    }
+
+    .contact-24-left {
+        border-radius: 22px 22px 0 0;
+    }
+
+    .contact-24-right {
+        border-radius: 0 0 22px 22px;
+    }
+
+    .contact-24-title {
+        font-size: 29px;
+    }
+
+    .contact-24-form-box {
+        padding: 28px 22px;
+    }
+}

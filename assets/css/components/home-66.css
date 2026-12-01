@@ -1,0 +1,160 @@
+/* home-66 */
+.home-66.section-wrapper {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+}
+
+.home-66 * {
+    font-family: "Poppins", sans-serif;
+    color: var(--text, #000);
+    line-height: 1.7;
+}
+
+.home-66-header {
+    margin-bottom: 60px;
+}
+
+.home-66-services {
+    display: inline-block;
+    margin: 16px 0 8px;
+    color: #666;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.home-66-main-title {
+    margin: 0;
+    color: var(--text, #000);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-66-section {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px 0;
+}
+
+.home-66-yellow {
+    background: var(--primary, #FFD500);
+}
+
+.home-66-white {
+    background: var(--bg, #fff);
+}
+
+.home-66-title {
+    margin: 0 0 25px;
+    color: var(--text, #000);
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-66-desc {
+    max-width: 90%;
+    margin-bottom: 30px;
+    color: #444;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.home-66-section ul {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.home-66-section ul li {
+    margin-bottom: 14px;
+    color: var(--text, #000);
+    font-size: 16px;
+}
+
+.home-66-section ul li:before {
+    content: "↳";
+    margin-right: 8px;
+    color: var(--primary, #FFD500);
+    font-weight: 700;
+}
+
+.home-66-section img {
+    display: block;
+    max-width: 90%;
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .15);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.home-66-section img:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .20);
+}
+
+@media(max-width:991px) {
+
+    .home-66.section-wrapper {
+        padding: 70px 0;
+    }
+
+    .home-66-main-title {
+        font-size: 36px;
+    }
+
+    .home-66-title {
+        font-size: 32px;
+    }
+
+    .home-66-section {
+        min-height: auto;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-66.section-wrapper {
+        padding: 60px 0;
+    }
+
+    .home-66-header {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .home-66-services {
+        font-size: 16px;
+    }
+
+    .home-66-main-title {
+        font-size: 30px;
+    }
+
+    .home-66-title {
+        font-size: 30px;
+    }
+
+    .home-66-desc {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .home-66-section {
+        min-height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .home-66-section img {
+        max-width: 100%;
+        margin-top: 25px;
+    }
+
+}

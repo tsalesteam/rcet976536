@@ -1,0 +1,214 @@
+/* contact-18 */
+.contact-18 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-18-wrapper {
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--light, #f8f8f5);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .08);
+}
+
+.contact-18-form-box {
+    padding: 60px 50px;
+    background: var(--light, #f8f8f5);
+}
+
+.contact-18-top-btn {
+    display: inline-block;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 30px;
+    background: var(--bg, #e7e9e1);
+    color: var(--text, #1b3326);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-18-title {
+    margin: 25px 0 12px;
+    color: var(--text, #1b3326);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.contact-18-desc {
+    margin-bottom: 30px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-18-input,
+.contact-18-textarea {
+    margin-bottom: 18px;
+    border: 1px solid var(--border, #ddd);
+    border-radius: 20px;
+    box-shadow: none;
+    transition: all .3s ease;
+}
+
+.contact-18-input:focus,
+.contact-18-textarea:focus {
+    border-color: var(--primary, #a4b795);
+    box-shadow: 0 0 0 4px rgba(164, 183, 149, .12);
+}
+
+.contact-18-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: var(--primary, #b7e000);
+    color: var(--text, #1b3326);
+    font-size: 15px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.contact-18-btn:hover {
+    background: var(--secondary, #9dc400);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.contact-18-image-side {
+    position: relative;
+    min-height: 500px;
+}
+
+.contact-18-call-box {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    max-width: 420px;
+    padding: 15px 20px;
+    border-radius: 30px;
+    background: var(--bg, #f8f8f5);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+}
+
+.contact-18-call-box p {
+    margin: 0;
+    color: var(--text, #1b3326);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.contact-18-call-box a {
+    color: var(--text, #1b3326);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.contact-18-icon {
+    margin-right: 12px;
+    color: var(--primary, #80c300);
+    font-size: 22px;
+}
+
+.contact-18-subscribe {
+    position: relative;
+    margin-top: -50px;
+    padding: 40px 0;
+    background: var(--text, #1b3326);
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+}
+
+.contact-18-subtext {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-18-subform {
+    display: inline-flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 30px;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+}
+
+.contact-18-email {
+    width: 250px;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    color: var(--text, #1b3326);
+    font-size: 14px;
+}
+
+.contact-18-arrow {
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary, #b7e000);
+    color: var(--text, #1b3326);
+    font-size: 18px;
+    transition: all .3s ease;
+}
+
+.contact-18-arrow:hover {
+    background: var(--secondary, #9dc400);
+    color: #fff;
+}
+
+@media(max-width:991px) {
+
+    .contact-18-title {
+        font-size: 36px;
+    }
+
+    .contact-18-form-box {
+        padding: 50px 35px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .contact-18-form-box {
+        padding: 30px 20px;
+    }
+
+    .contact-18-title {
+        font-size: 30px;
+    }
+
+    .contact-18-image-side {
+        min-height: 300px;
+    }
+
+    .contact-18-call-box {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        margin: 15px;
+    }
+
+    .contact-18-subscribe {
+        margin-top: 0;
+        padding: 35px 20px;
+        border-top-left-radius: 40px;
+        border-top-right-radius: 40px;
+    }
+
+    .contact-18-subform {
+        display: flex;
+        width: 100%;
+    }
+
+    .contact-18-email {
+        width: 100%;
+    }
+
+}

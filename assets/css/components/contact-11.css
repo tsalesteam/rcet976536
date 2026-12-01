@@ -1,0 +1,407 @@
+.contact-11 {
+    padding: 80px 0;
+    background: var(--bg, #f2f4fb);
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-11 .contact-11-section {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--light, #fff);
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .06);
+}
+
+.contact-11 .contact-11-left {
+    flex: 1 1 55%;
+    min-width: 0;
+    padding: 42px 40px;
+    background: var(--secondary, #232323);
+    border-radius: 24px;
+    color: var(--light, #fff);
+}
+
+.contact-11 .contact-11-eyebrow,
+.contact-11 .contact-11-other-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    color: var(--primary, #4e74f9);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.contact-11 .contact-11-eyebrow i,
+.contact-11 .contact-11-other-label i {
+    font-size: 17px;
+}
+
+.contact-11 .contact-11-title {
+    margin: 0 0 16px;
+    color: var(--light, #fff);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.contact-11 .contact-11-description {
+    max-width: 600px;
+    margin: 0 0 30px;
+    color: rgba(255, 255, 255, .68);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.contact-11 .contact-11-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-11 .contact-11-form label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, .88);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-11 .contact-11-form label i {
+    color: var(--primary, #4e74f9);
+    font-size: 15px;
+}
+
+.contact-11 .contact-11-input-wrap {
+    position: relative;
+}
+
+.contact-11 .contact-11-input-wrap > i {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    z-index: 1;
+    color: rgba(255, 255, 255, .42);
+    font-size: 17px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.contact-11 .contact-11-input-wrap input,
+.contact-11 .contact-11-input-wrap textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 18px 14px 46px;
+    background: rgba(255, 255, 255, .055);
+    border: 1px solid rgba(255, 255, 255, .11);
+    border-radius: 14px;
+    color: var(--light, #fff);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+    transition: .3s ease;
+}
+
+.contact-11 .contact-11-input-wrap textarea {
+    min-height: 135px;
+    resize: vertical;
+    padding-top: 15px;
+}
+
+.contact-11 .contact-11-textarea-wrap > i {
+    top: 20px;
+    transform: none;
+}
+
+.contact-11 .contact-11-input-wrap input::placeholder,
+.contact-11 .contact-11-input-wrap textarea::placeholder {
+    color: rgba(255, 255, 255, .42);
+}
+
+.contact-11 .contact-11-input-wrap input:focus,
+.contact-11 .contact-11-input-wrap textarea:focus {
+    outline: none;
+    border-color: var(--primary, #4e74f9);
+    background: rgba(255, 255, 255, .08);
+    box-shadow: 0 0 0 4px rgba(78, 116, 249, .1);
+}
+
+.contact-11 .contact-11-input-wrap:focus-within > i {
+    color: var(--primary, #4e74f9);
+}
+
+.contact-11 .contact-11-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 52px;
+    margin-top: 4px;
+    padding: 0 26px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--primary, #4e74f9);
+    color: var(--light, #fff);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.contact-11 .contact-11-btn i {
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.contact-11 .contact-11-btn:hover {
+    color: var(--light, #fff);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(78, 116, 249, .25);
+}
+
+.contact-11 .contact-11-btn:hover i {
+    transform: translateX(4px);
+}
+
+.contact-11 .contact-11-form-message {
+    min-height: 20px;
+    margin-top: 14px;
+}
+
+.contact-11 .contact-11-form-message .form-message {
+    margin: 0;
+    color: rgba(255, 255, 255, .8);
+    font-size: 13px;
+}
+
+.contact-11 .contact-11-right {
+    flex: 1 1 45%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contact-11 .contact-11-img {
+    width: 100%;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--light, #fff);
+}
+
+.contact-11 .contact-11-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.contact-11 .contact-11-other {
+    flex: 1;
+    padding: 28px 30px;
+    background: var(--light, #fff);
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 24px;
+}
+
+.contact-11 .contact-11-other-label {
+    margin-bottom: 8px;
+}
+
+.contact-11 .contact-11-other h4 {
+    margin: 0 0 22px;
+    color: var(--text, #222);
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.contact-11 .contact-11-icon-box {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: center;
+    gap: 14px;
+    min-height: 66px;
+    padding: 10px 0;
+    border-top: 1px solid var(--border, #e8edf3);
+}
+
+.contact-11 .contact-11-icon-box:first-of-type {
+    border-top: 0;
+}
+
+.contact-11 .contact-11-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--primary, #4e74f9);
+    color: var(--light, #fff);
+}
+
+.contact-11 .contact-11-icon i {
+    font-size: 20px;
+}
+
+.contact-11 .contact-11-icon-content {
+    min-width: 0;
+}
+
+.contact-11 .contact-11-icon-content span {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text, #222);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.contact-11 .contact-11-icon-content strong {
+    display: block;
+    color: var(--text, #555);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+@media (max-width: 1199px) {
+    .contact-11 .contact-11-section {
+        margin: 0 15px;
+    }
+
+    .contact-11 .contact-11-left {
+        padding: 36px 32px;
+    }
+
+    .contact-11 .contact-11-title {
+        font-size: 36px;
+    }
+
+    .contact-11 .contact-11-img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 991px) {
+    .contact-11 {
+        padding: 70px 0;
+    }
+
+    .contact-11 .contact-11-section {
+        flex-direction: column;
+        max-width: 720px;
+    }
+
+    .contact-11 .contact-11-left,
+    .contact-11 .contact-11-right {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .contact-11 .contact-11-img {
+        height: 420px;
+    }
+
+    .contact-11 .contact-11-other {
+        flex: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-11 {
+        padding: 60px 0;
+    }
+
+    .contact-11 .contact-11-section {
+        margin: 0 10px;
+        padding: 14px;
+        gap: 14px;
+        border-radius: 24px;
+    }
+
+    .contact-11 .contact-11-left {
+        padding: 30px 22px;
+        border-radius: 20px;
+    }
+
+    .contact-11 .contact-11-title {
+        font-size: 30px;
+    }
+
+    .contact-11 .contact-11-description {
+        margin-bottom: 26px;
+    }
+
+    .contact-11 .contact-11-img {
+        height: 350px;
+        border-radius: 20px;
+    }
+
+    .contact-11 .contact-11-other {
+        padding: 24px 22px;
+        border-radius: 20px;
+    }
+
+    .contact-11 .contact-11-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 575px) {
+    .contact-11 .contact-11-left {
+        padding: 26px 18px;
+    }
+
+    .contact-11 .contact-11-title {
+        font-size: 27px;
+    }
+
+    .contact-11 .contact-11-img {
+        height: 300px;
+    }
+
+    .contact-11 .contact-11-other {
+        padding: 22px 18px;
+    }
+
+    .contact-11 .contact-11-other h4 {
+        font-size: 21px;
+    }
+
+    .contact-11 .contact-11-icon-box {
+        grid-template-columns: 44px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .contact-11 .contact-11-icon {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 400px) {
+    .contact-11 .contact-11-section {
+        margin: 0 5px;
+    }
+
+    .contact-11 .contact-11-img {
+        height: 270px;
+    }
+}

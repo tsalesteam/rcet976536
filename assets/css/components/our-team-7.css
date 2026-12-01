@@ -1,0 +1,149 @@
+.our-team-7 {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.our-team-7 * {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.our-team-7-heading {
+    max-width: 760px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.our-team-7-subtitle {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 7px 18px;
+    background: var(--light, #eaf7f4);
+    border-radius: 40px;
+    color: var(--primary, #18a689);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.our-team-7-title {
+    margin: 0 0 18px;
+    color: var(--text, #1b1b1b);
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.our-team-7-description {
+    color: var(--text, #666666);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.our-team-7-card {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 30px;
+    background: var(--light, #eaf7f4);
+    border-radius: 26px;
+    box-shadow: 0 20px 55px rgba(24, 166, 137, .08);
+    transition: all .35s ease;
+}
+
+.our-team-7-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(24, 166, 137, .16);
+}
+
+.our-team-7-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.our-team-7-image img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.our-team-7-card:hover .our-team-7-image img {
+    transform: scale(1.06);
+}
+
+.our-team-7-image:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 45%;
+    background: linear-gradient(to top, rgba(20, 40, 35, .88), transparent);
+}
+
+.our-team-7-overlay {
+    position: absolute;
+    right: 28px;
+    bottom: 25px;
+    left: 28px;
+    z-index: 5;
+}
+
+.our-team-7-overlay h4 {
+    margin: 0;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.our-team-7-overlay span {
+    display: block;
+    margin-top: 6px;
+    color: #d8f5ef;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media(max-width:991px) {
+
+    .our-team-7 {
+        padding: 70px 0;
+    }
+
+    .our-team-7-heading {
+        margin-bottom: 50px;
+    }
+
+    .our-team-7-title {
+        font-size: 36px;
+    }
+
+    .our-team-7-image img {
+        height: 380px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .our-team-7 {
+        padding: 60px 0;
+    }
+
+    .our-team-7-title {
+        font-size: 30px;
+    }
+
+    .our-team-7-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .our-team-7-image img {
+        height: 400px;
+    }
+
+}

@@ -1,0 +1,152 @@
+.home-49 {
+    padding: 80px 15px;
+    background: linear-gradient(135deg, var(--text, #073725), #0f5138);
+    color: #fff;
+}
+
+.home-49 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.section-wrapper.home-49 {
+    padding: 80px 15px;
+    background: linear-gradient(135deg, var(--text, #073725), #0f5138);
+    color: #fff;
+}
+
+.home-49 .home-49-title {
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+    letter-spacing: 1px;
+}
+
+.home-49 .home-49-subtext {
+    max-width: 620px;
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, .75);
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.home-49 .home-49-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 34px;
+    border: 2px solid rgba(255, 255, 255, .85);
+    border-radius: 50px;
+    background: transparent;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.home-49 .home-49-btn i {
+    margin-left: 10px;
+    transition: transform .35s ease;
+}
+
+.home-49 .home-49-btn:hover {
+    background: #fff;
+    color: var(--text, #073725);
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .2);
+}
+
+.home-49 .home-49-btn:hover i {
+    transform: translateX(5px);
+}
+
+.home-49 .home-49-cards {
+    margin-top: 60px;
+}
+
+.home-49 .home-49-card {
+    height: 100%;
+    padding: 35px 28px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .12);
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .18);
+    transition: all .35s ease;
+}
+
+.home-49 .home-49-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, .28);
+}
+
+.home-49 .home-49-card-number {
+    margin-bottom: 16px;
+    color: var(--accent, #47a883);
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.home-49 .home-49-card-title {
+    margin-bottom: 14px;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 34px;
+}
+
+.home-49 .home-49-card-desc {
+    color: rgba(255, 255, 255, .75);
+    font-size: 15px;
+    line-height: 28px;
+}
+
+@media(max-width:991px) {
+
+    .home-49,
+    .section-wrapper.home-49 {
+        padding: 70px 15px;
+    }
+
+    .home-49 .home-49-title {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-49,
+    .section-wrapper.home-49 {
+        padding: 60px 15px;
+    }
+
+    .home-49 .home-49-title {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .home-49 .home-49-subtext {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .home-49 .home-49-btn {
+        width: 100%;
+    }
+
+    .home-49 .home-49-card {
+        padding: 28px 22px;
+        border-radius: 24px;
+    }
+
+    .home-49 .home-49-card-number {
+        font-size: 46px;
+    }
+
+}

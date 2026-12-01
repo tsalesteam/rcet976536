@@ -1,0 +1,139 @@
+/* home-59 */
+.home-59.section-wrapper {
+    position: relative;
+    padding: 120px 15px;
+    background-size: cover !important;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.home-59 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.home-59-yoga-text {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    font-size: 150px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 5px;
+    background: linear-gradient(90deg, var(--border, #999), var(--text, #333), var(--border, #999));
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: home-59-gradientMove 5s linear infinite;
+    transition: transform .35s ease;
+}
+
+.home-59-yoga-text:hover {
+    transform: perspective(700px) rotateY(12deg) rotateX(8deg);
+}
+
+@keyframes home-59-gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.home-59-yoga-img {
+    position: absolute;
+    top: -20px;
+    left: 40%;
+    max-width: 700px;
+    transition: transform .4s ease;
+}
+
+.home-59-yoga-img:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+.home-59-small-title {
+    margin-bottom: -20px;
+    color: var(--text, #222);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.home-59-day {
+    display: inline-block;
+    margin-left: 10px;
+    color: var(--primary, #666);
+    font-size: 22px;
+    font-weight: 700;
+    transform: rotate(90deg);
+}
+
+.home-59-date {
+    margin-top: 20px;
+    color: var(--text, #222);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.home-59-subtext {
+    max-width: 600px;
+    margin: 10px auto 0;
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+@media(max-width:991px) {
+
+    .home-59.section-wrapper {
+        padding: 90px 15px;
+    }
+
+    .home-59-yoga-text {
+        font-size: 110px;
+    }
+
+    .home-59-yoga-img {
+        max-width: 500px;
+        left: 38%;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-59.section-wrapper {
+        padding: 60px 15px;
+        text-align: center;
+    }
+
+    .home-59-yoga-text {
+        font-size: 56px;
+        letter-spacing: 2px;
+    }
+
+    .home-59-yoga-img {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: block;
+        max-width: 250px;
+        margin: 25px auto 0;
+    }
+
+    .home-59-small-title {
+        margin-bottom: 10px;
+    }
+
+    .home-59-day {
+        transform: none;
+        margin-left: 6px;
+    }
+
+}

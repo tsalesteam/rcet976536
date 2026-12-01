@@ -1,0 +1,343 @@
+.home-33 {
+    padding: 90px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+    color: var(--text, #222);
+}
+
+.home-33 .home-33-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.home-33 .home-33-image-column,
+.home-33 .home-33-content-column {
+    display: flex;
+}
+
+.home-33 .home-33-image-column {
+    padding-right: 30px;
+}
+
+.home-33 .home-33-content-column {
+    padding-left: 30px;
+}
+
+.home-33 .home-33-image-box {
+    position: relative;
+    width: 100%;
+    height: 510px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--light, #f4f4f4);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .09);
+}
+
+.home-33 .home-33-image-box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .55s ease;
+}
+
+.home-33 .home-33-image-box:hover img {
+    transform: scale(1.05);
+}
+
+.home-33 .home-33-image-badge {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 17px;
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .95);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, .12);
+}
+
+.home-33 .home-33-image-badge > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: var(--primary, #ef4444);
+    color: var(--light, #fff);
+    font-size: 19px;
+}
+
+.home-33 .home-33-image-badge strong {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--text, #222);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.home-33 .home-33-image-badge span {
+    display: block;
+    color: var(--text, #777);
+    font-size: 9px;
+}
+
+.home-33 .home-33-content-box {
+    width: 100%;
+    max-width: 570px;
+}
+
+.home-33 .home-33-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 17px;
+    color: var(--primary, #ef4444);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.home-33 .home-33-eyebrow i {
+    font-size: 17px;
+}
+
+.home-33 .home-33-title {
+    margin: 0 0 20px;
+    color: var(--text, #222);
+    font-size: 43px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-33 .home-33-title span {
+    color: var(--primary, #ef4444);
+}
+
+.home-33 .home-33-description {
+    margin: 0 0 26px;
+    color: var(--text, #666);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.home-33 .home-33-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.home-33 .home-33-feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 15px;
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 14px;
+    background: var(--light, #fff);
+    transition: .3s ease;
+}
+
+.home-33 .home-33-feature:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .06);
+}
+
+.home-33 .home-33-feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border-radius: 12px;
+    background: var(--light, #f4f4f4);
+    color: var(--primary, #ef4444);
+}
+
+.home-33 .home-33-feature-icon i {
+    font-size: 19px;
+}
+
+.home-33 .home-33-feature strong {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--text, #222);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.home-33 .home-33-feature p {
+    margin: 0;
+    color: var(--text, #777);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.home-33 .home-33-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    min-height: 52px;
+    padding: 0 25px;
+    border-radius: 50px;
+    background: var(--primary, #ef4444);
+    color: var(--light, #fff);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.home-33 .home-33-btn i {
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.home-33 .home-33-btn:hover {
+    background: var(--secondary, #dc2626);
+    color: var(--light, #fff);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .15);
+}
+
+.home-33 .home-33-btn:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 1199px) {
+    .home-33 {
+        padding: 80px 0;
+    }
+
+    .home-33 .home-33-image-column {
+        padding-right: 20px;
+    }
+
+    .home-33 .home-33-content-column {
+        padding-left: 20px;
+    }
+
+    .home-33 .home-33-image-box {
+        height: 460px;
+    }
+
+    .home-33 .home-33-title {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 991px) {
+    .home-33 {
+        padding: 70px 0;
+    }
+
+    .home-33 .home-33-row {
+        display: block;
+    }
+
+    .home-33 .home-33-image-column,
+    .home-33 .home-33-content-column {
+        display: block;
+        padding: 0;
+    }
+
+    .home-33 .home-33-image-column {
+        margin-bottom: 40px;
+    }
+
+    .home-33 .home-33-image-box {
+        height: 420px;
+    }
+
+    .home-33 .home-33-content-box {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .home-33 .home-33-title {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-33 {
+        padding: 60px 0;
+    }
+
+    .home-33 .home-33-image-column {
+        margin-bottom: 32px;
+    }
+
+    .home-33 .home-33-image-box {
+        height: 350px;
+        border-radius: 22px;
+    }
+
+    .home-33 .home-33-content-box {
+        text-align: center;
+    }
+
+    .home-33 .home-33-title {
+        font-size: 30px;
+    }
+
+    .home-33 .home-33-description {
+        font-size: 13px;
+    }
+
+    .home-33 .home-33-features {
+        text-align: left;
+    }
+
+    .home-33 .home-33-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-33 {
+        padding: 50px 0;
+    }
+
+    .home-33 .home-33-image-box {
+        height: 290px;
+        border-radius: 18px;
+    }
+
+    .home-33 .home-33-title {
+        font-size: 27px;
+    }
+
+    .home-33 .home-33-image-badge {
+        left: 12px;
+        bottom: 12px;
+        padding: 9px 12px;
+    }
+
+    .home-33 .home-33-image-badge > i {
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+    }
+
+    .home-33 .home-33-image-badge strong {
+        font-size: 10px;
+    }
+
+    .home-33 .home-33-image-badge span {
+        font-size: 8px;
+    }
+
+    .home-33 .home-33-feature {
+        padding: 11px;
+    }
+}

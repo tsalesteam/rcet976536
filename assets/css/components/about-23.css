@@ -1,0 +1,314 @@
+.about-23 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-23 *,
+.about-23 *::before,
+.about-23 *::after {
+    box-sizing: border-box;
+}
+
+.about-23 .container {
+    width: 100%;
+}
+
+.about-23 .about-23-row {
+    display: flex;
+    align-items: center;
+    margin: 0 -15px;
+}
+
+.about-23 .about-23-image-column,
+.about-23 .about-23-content-column {
+    padding: 0 15px;
+}
+
+.about-23 .about-23-video-wrap {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: var(--light, #f5f5f5);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .09);
+}
+
+.about-23 .about-23-video-wrap img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .5s ease;
+}
+
+.about-23 .about-23-video-wrap:hover img {
+    transform: scale(1.04);
+}
+
+.about-23 .about-23-video-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 50%;
+    background: var(--primary, #616dcc);
+    color: var(--light, #fff);
+    font-size: 25px;
+    text-decoration: none;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .18);
+    transition: .3s ease;
+}
+
+.about-23 .about-23-video-btn:hover {
+    background: var(--secondary, #4f5bb5);
+    color: var(--light, #fff);
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.about-23 .about-23-content {
+    padding: 20px 20px 20px 45px;
+}
+
+.about-23 .about-23-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 16px;
+    color: var(--primary, #616dcc);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.about-23 .about-23-tag i {
+    font-size: 16px;
+}
+
+.about-23 .about-23-heading {
+    max-width: 550px;
+    margin: 0 0 18px;
+    color: var(--text, #222);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.5px;
+}
+
+.about-23 .about-23-description {
+    max-width: 560px;
+    margin: 0 0 25px;
+    color: var(--text, #666);
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.about-23 .about-23-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.about-23 .about-23-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--text, #444);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.about-23 .about-23-features li i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: var(--light, #f1f2f8);
+    color: var(--primary, #616dcc);
+    font-size: 12px;
+}
+
+.about-23 .about-23-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.about-23 .about-23-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 125px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.about-23 .about-23-read {
+    border: 1px solid var(--accent, #ff4d4d);
+    background: var(--accent, #ff4d4d);
+    color: var(--light, #fff);
+}
+
+.about-23 .about-23-read:hover {
+    background: var(--secondary, #4f5bb5);
+    border-color: var(--secondary, #4f5bb5);
+    color: var(--light, #fff);
+    transform: translateY(-2px);
+}
+
+.about-23 .about-23-contact {
+    border: 1px solid var(--border, #e5e8ef);
+    background: var(--bg, #fff);
+    color: var(--text, #222);
+}
+
+.about-23 .about-23-contact:hover {
+    border-color: var(--primary, #616dcc);
+    background: var(--primary, #616dcc);
+    color: var(--light, #fff);
+    transform: translateY(-2px);
+}
+
+.about-23 .about-23-buttons .btn i {
+    font-size: 15px;
+    transition: transform .25s ease;
+}
+
+.about-23 .about-23-buttons .btn:hover i {
+    transform: translateX(3px);
+}
+
+@media (max-width: 1199px) {
+    .about-23 .about-23-video-wrap,
+    .about-23 .about-23-video-wrap img {
+        height: 460px;
+    }
+
+    .about-23 .about-23-content {
+        padding-left: 30px;
+    }
+
+    .about-23 .about-23-heading {
+        font-size: 37px;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-23 {
+        padding: 70px 0;
+    }
+
+    .about-23 .about-23-row {
+        align-items: flex-start;
+    }
+
+    .about-23 .about-23-video-wrap,
+    .about-23 .about-23-video-wrap img {
+        height: 420px;
+    }
+
+    .about-23 .about-23-content {
+        padding: 10px 0 10px 25px;
+    }
+
+    .about-23 .about-23-heading {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-23 {
+        padding: 55px 0;
+    }
+
+    .about-23 .about-23-row {
+        display: block;
+        margin: 0;
+    }
+
+    .about-23 .about-23-image-column,
+    .about-23 .about-23-content-column {
+        width: 100%;
+        padding: 0;
+    }
+
+    .about-23 .about-23-image-column {
+        margin-bottom: 35px;
+    }
+
+    .about-23 .about-23-video-wrap,
+    .about-23 .about-23-video-wrap img {
+        height: 350px;
+    }
+
+    .about-23 .about-23-video-btn {
+        width: 62px;
+        height: 62px;
+        font-size: 23px;
+    }
+
+    .about-23 .about-23-content {
+        padding: 0;
+    }
+
+    .about-23 .about-23-heading {
+        font-size: 30px;
+        line-height: 1.25;
+    }
+
+    .about-23 .about-23-description {
+        font-size: 12px;
+    }
+
+    .about-23 .about-23-buttons {
+        width: 100%;
+    }
+
+    .about-23 .about-23-buttons .btn {
+        flex: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-23 .about-23-video-wrap,
+    .about-23 .about-23-video-wrap img {
+        height: 290px;
+    }
+
+    .about-23 .about-23-heading {
+        font-size: 27px;
+    }
+
+    .about-23 .about-23-buttons {
+        flex-direction: column;
+    }
+
+    .about-23 .about-23-buttons .btn {
+        width: 100%;
+        flex: none;
+    }
+}

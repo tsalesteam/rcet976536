@@ -1,0 +1,201 @@
+.contact-14 {
+    padding: 80px 0;
+    background: var(--bg, #f7f5f2);
+}
+
+.contact-14 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.contact-14 .container {
+    max-width: 1120px;
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.08);
+}
+
+.contact-14 .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+.contact-14 .left-col,
+.contact-14 .right-col {
+    width: 50%;
+    min-height: 620px;
+    padding: 55px 50px;
+}
+
+.contact-14 .left-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #fff;
+}
+
+.contact-14 .right-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #f8f7f5;
+    border-left: 1px solid #eee;
+}
+
+.contact-14 .heading-small {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 14px;
+    color: var(--primary, #c7a57f);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-14 .heading-small:before {
+    content: "";
+    width: 25px;
+    height: 1px;
+    background: var(--primary, #c7a57f);
+}
+
+.contact-14 h2 {
+    max-width: 450px;
+    margin: 0 0 22px;
+    color: var(--text, #1d3a5e);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.contact-14 p {
+    margin: 0 0 16px;
+    color: #707070;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-14 p.highlight {
+    margin-top: 10px;
+    margin-bottom: 3px;
+    color: var(--text, #1d3a5e);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-14 .form-control {
+    width: 100%;
+    height: 54px;
+    margin-bottom: 14px;
+    padding: 14px 17px;
+    background: #fff;
+    border: 1px solid #ddd9d3;
+    border-radius: 12px;
+    outline: none;
+    box-shadow: none;
+    font-size: 14px;
+    transition: .25s;
+}
+
+.contact-14 .form-control:focus {
+    border-color: var(--primary, #c7a57f);
+    box-shadow: 0 0 0 4px rgba(199,165,127,.12);
+}
+
+.contact-14 textarea.form-control {
+    height: 145px;
+    resize: vertical;
+}
+
+.contact-14 .btn-send {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 175px;
+    padding: 14px 30px;
+    background: var(--primary, #c7a57f);
+    border: 0;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.contact-14 .btn-send:hover {
+    background: var(--secondary, #ae8b61);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+@media (max-width: 991px) {
+    .contact-14 {
+        padding: 65px 0;
+    }
+
+    .contact-14 .container {
+        margin: 0 20px;
+    }
+
+    .contact-14 .left-col,
+    .contact-14 .right-col {
+        padding: 45px 35px;
+    }
+
+    .contact-14 h2 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-14 {
+        padding: 55px 0;
+    }
+
+    .contact-14 .container {
+        margin: 0 15px;
+        border-radius: 22px;
+    }
+
+    .contact-14 .row {
+        display: block;
+    }
+
+    .contact-14 .left-col,
+    .contact-14 .right-col {
+        width: 100%;
+        min-height: auto;
+        padding: 38px 24px;
+    }
+
+    .contact-14 .right-col {
+        border-left: 0;
+        border-top: 1px solid #eee;
+    }
+
+    .contact-14 h2 {
+        font-size: 28px;
+    }
+
+    .contact-14 form .col-xs-6 {
+        width: 50%;
+    }
+
+    .contact-14 .btn-send {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-14 form .col-xs-6 {
+        width: 100%;
+    }
+}

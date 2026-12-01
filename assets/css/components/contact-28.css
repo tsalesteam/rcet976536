@@ -1,0 +1,221 @@
+.contact-28.section-wrapper {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.contact-28.section-wrapper * {
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-28-badge {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 18px;
+    background: var(--light, #eef5ff);
+    border-radius: 30px;
+    color: var(--primary, #2563eb);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contact-28-title {
+    margin: 0 0 20px;
+    color: var(--text, #0f172a);
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.contact-28-description {
+    margin-bottom: 30px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-28-image-box {
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .10);
+}
+
+.contact-28-image-box img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.contact-28-image-box:hover img {
+    transform: scale(1.05);
+}
+
+.contact-28-form-card {
+    height: 100%;
+    padding: 40px;
+    background: var(--light, #edf4ff);
+    border-radius: 20px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .08);
+}
+
+.contact-28-form-heading {
+    margin: 0 0 10px;
+    color: var(--text, #0f172a);
+    font-weight: 700;
+}
+
+.contact-28-form-text {
+    margin-bottom: 30px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.contact-28-input,
+.contact-28-textarea {
+    width: 100%;
+    padding: 12px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border, #cbd5e1);
+    border-radius: 0;
+    box-shadow: none;
+    transition: border-color .3s ease;
+}
+
+.contact-28-input {
+    margin-bottom: 20px;
+}
+
+.contact-28-textarea {
+    resize: none;
+}
+
+.contact-28-input:focus,
+.contact-28-textarea:focus {
+    outline: none;
+    border-bottom-color: var(--primary, #2563eb);
+    box-shadow: none;
+}
+
+.contact-28-send-btn {
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: var(--primary, #2563eb);
+    border: none;
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 600;
+    transition: all .35s ease;
+}
+
+.contact-28-send-btn:hover {
+    background: var(--secondary, #1d4ed8);
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, .20);
+}
+
+.contact-28-help-section {
+    margin-top: 80px;
+}
+
+.contact-28-help-title {
+    margin: 0 0 10px;
+    color: var(--text, #0f172a);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.contact-28-help-subtitle {
+    margin-bottom: 35px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.contact-28-info-card {
+    height: 100%;
+    padding: 30px;
+    background: var(--light, #edf4ff);
+    border-radius: 18px;
+    transition: all .35s ease;
+}
+
+.contact-28-info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .10);
+}
+
+.contact-28-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 20px;
+    background: #fff;
+    border-radius: 12px;
+    color: var(--primary, #2563eb);
+    font-size: 22px;
+}
+
+.contact-28-info-card h4 {
+    margin: 0 0 10px;
+    color: var(--text, #0f172a);
+    font-weight: 700;
+}
+
+.contact-28-info-card p {
+    margin-bottom: 15px;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.contact-28-info-card span {
+    display: block;
+    min-height: 50px;
+    color: var(--text, #0f172a);
+    font-weight: 700;
+    line-height: 1.8;
+}
+
+@media(max-width:991px) {
+
+    .contact-28.section-wrapper {
+        padding: 70px 0;
+    }
+
+    .contact-28-title {
+        font-size: 42px;
+    }
+
+    .contact-28-help-title {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .contact-28.section-wrapper {
+        padding: 60px 0;
+    }
+
+    .contact-28-title {
+        font-size: 30px;
+    }
+
+    .contact-28-help-title {
+        font-size: 30px;
+    }
+
+    .contact-28-form-card {
+        margin-top: 30px;
+        padding: 30px 25px;
+    }
+
+    .contact-28-info-card {
+        margin-bottom: 20px;
+    }
+
+}

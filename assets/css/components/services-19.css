@@ -1,0 +1,185 @@
+.services-19 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+}
+
+.services-19 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.services-19 .services-19-subtitle {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--primary, #c19f6e);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.services-19 .services-19-heading {
+    margin-bottom: 50px;
+    color: var(--text, #225743);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+}
+
+.services-19 .services-19-card {
+    height: 100%;
+    padding: 35px 30px;
+    margin-bottom: 30px;
+    background: #fff;
+    border: 1px solid var(--border, #ececec);
+    border-bottom: 4px solid var(--primary, #f0c975);
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .06);
+    transition: all .35s ease;
+}
+
+.services-19 .services-19-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, .12);
+}
+
+.services-19 .services-19-card-dark {
+    background: linear-gradient(135deg, var(--text, #225743), #184032);
+    border: none;
+    color: #fff;
+}
+
+.services-19 .services-19-icon-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 74px;
+    height: 74px;
+    margin-bottom: 24px;
+    background: var(--text, #225743);
+    color: #fff;
+    border-radius: 22px;
+    transition: all .35s ease;
+}
+
+.services-19 .services-19-card:hover .services-19-icon-wrap {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.services-19 .services-19-icon-dark {
+    background: var(--primary, #f0c975);
+    color: var(--text, #225743);
+}
+
+.services-19 .services-19-icon {
+    font-size: 32px;
+}
+
+.services-19 .services-19-type {
+    margin-bottom: 10px;
+    color: var(--primary, #c19f6e);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.services-19 .services-19-type-light {
+    color: var(--accent, #f0c975);
+}
+
+.services-19 .services-19-title {
+    margin-bottom: 14px;
+    color: var(--text, #225743);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 34px;
+}
+
+.services-19 .services-19-title-light {
+    color: #fff;
+}
+
+.services-19 .services-19-text {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.services-19 .services-19-text-light {
+    color: rgba(255, 255, 255, .8);
+}
+
+.services-19 .services-19-link {
+    color: var(--text, #225743);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.services-19 .services-19-link:hover {
+    color: var(--primary, #c19f6e);
+}
+
+.services-19 .services-19-link-light {
+    color: var(--accent, #f0c975);
+}
+
+.services-19 .services-19-link-light:hover {
+    color: #fff;
+}
+
+.services-19 .services-19-dots {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.services-19 .services-19-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 0 6px;
+    background: var(--border, #cfcfcf);
+    border-radius: 50%;
+    transition: all .3s ease;
+}
+
+.services-19 .services-19-dot.active {
+    width: 32px;
+    border-radius: 50px;
+    background: var(--text, #225743);
+}
+
+@media(max-width:991px) {
+
+    .services-19 {
+        padding: 70px 0;
+    }
+
+    .services-19 .services-19-heading {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .services-19 {
+        padding: 60px 0;
+    }
+
+    .services-19 .services-19-heading {
+        margin-bottom: 40px;
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .services-19 .services-19-card {
+        padding: 28px 24px;
+        border-radius: 24px;
+        margin-bottom: 20px;
+    }
+
+}

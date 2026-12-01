@@ -1,0 +1,313 @@
+
+.blog-8 {
+    padding: 85px 0;
+    background: var(--bg, #f5f7fa);
+    color: var(--text, #222);
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.blog-8 *,
+.blog-8 *::before,
+.blog-8 *::after {
+    box-sizing: border-box;
+}
+
+.blog-8 .blog-8-section-wrapper {
+    position: relative;
+    padding: 65px 35px 70px;
+    border: 1px solid var(--border, #e8e8e8);
+    border-radius: 28px;
+    background: var(--light, #fff);
+    box-shadow: 0 20px 55px rgba(0, 0, 0, .05);
+}
+
+.blog-8 .blog-8-header {
+    max-width: 650px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.blog-8 .blog-8-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 11px;
+    color: var(--primary, #5b7cff);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.blog-8 .blog-8-eyebrow i {
+    font-size: 16px;
+}
+
+.blog-8 .blog-8-title {
+    margin: 0 0 11px;
+    color: var(--text, #222);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.6px;
+}
+
+.blog-8 .blog-8-subtitle {
+    max-width: 560px;
+    margin: 0 auto;
+    color: var(--text, #222);
+    opacity: .55;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.blog-8 .blog-8-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-right: -10px;
+    margin-left: -10px;
+}
+
+.blog-8 .blog-8-card-wrapper {
+    display: flex;
+    padding: 10px;
+}
+
+.blog-8 .blog-8-card {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border, #e8e8e8);
+    border-radius: 18px;
+    background: var(--light, #fff);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .06);
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+
+.blog-8 .blog-8-card:hover {
+    border-color: var(--primary, #5b7cff);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, .11);
+    transform: translateY(-7px);
+}
+
+.blog-8 .blog-8-top {
+    position: relative;
+    width: 100%;
+    height: 155px;
+    overflow: hidden;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.blog-8 .blog-8-top::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, .03),
+        rgba(0, 0, 0, .18)
+    );
+}
+
+.blog-8 .blog-8-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 30px;
+    padding: 6px 11px;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, .92);
+    color: var(--text, #222);
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+    box-shadow: 0 7px 18px rgba(0, 0, 0, .1);
+    backdrop-filter: blur(8px);
+}
+
+.blog-8 .blog-8-badge i {
+    color: var(--primary, #5b7cff);
+    font-size: 14px;
+    transition: transform .3s ease;
+}
+
+.blog-8 .blog-8-card:hover .blog-8-badge i {
+    transform: translateX(3px);
+}
+
+.blog-8 .blog-8-profile {
+    position: relative;
+    z-index: 3;
+    min-height: 155px;
+    margin-top: -38px;
+    padding: 0 18px 25px;
+    text-align: center;
+}
+
+.blog-8 .blog-8-profile-image {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 4px solid var(--light, #fff);
+    border-radius: 50%;
+    background: var(--light, #fff);
+    box-shadow: 0 9px 24px rgba(0, 0, 0, .14);
+}
+
+.blog-8 .blog-8-profile-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.blog-8 .blog-8-name {
+    margin: 14px 0 5px;
+    color: var(--text, #222);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.blog-8 .blog-8-job {
+    margin: 0;
+    color: var(--text, #222);
+    opacity: .48;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+@media (max-width: 1199px) {
+    .blog-8 {
+        padding: 75px 0;
+    }
+
+    .blog-8 .blog-8-section-wrapper {
+        padding-right: 25px;
+        padding-left: 25px;
+    }
+
+    .blog-8 .blog-8-top {
+        height: 145px;
+    }
+}
+
+@media (max-width: 991px) {
+    .blog-8 {
+        padding: 65px 0;
+    }
+
+    .blog-8 .blog-8-section-wrapper {
+        padding-top: 55px;
+        padding-bottom: 60px;
+    }
+
+    .blog-8 .blog-8-title {
+        font-size: 36px;
+    }
+
+    .blog-8 .blog-8-header {
+        margin-bottom: 38px;
+    }
+
+    .blog-8 .blog-8-card-wrapper {
+        margin-bottom: 10px;
+    }
+
+    .blog-8 .blog-8-top {
+        height: 160px;
+    }
+}
+
+@media (max-width: 767px) {
+    .blog-8 {
+        padding: 55px 0;
+    }
+
+    .blog-8 .blog-8-section-wrapper {
+        padding: 45px 15px 50px;
+        border-radius: 22px;
+    }
+
+    .blog-8 .blog-8-title {
+        font-size: 30px;
+    }
+
+    .blog-8 .blog-8-subtitle {
+        font-size: 10px;
+    }
+
+    .blog-8 .blog-8-header {
+        margin-bottom: 30px;
+    }
+
+    .blog-8 .blog-8-row {
+        margin-right: -7px;
+        margin-left: -7px;
+    }
+
+    .blog-8 .blog-8-card-wrapper {
+        padding: 7px;
+    }
+
+    .blog-8 .blog-8-card {
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .blog-8 .blog-8-top {
+        height: 170px;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-8 {
+        padding: 45px 0;
+    }
+
+    .blog-8 .blog-8-section-wrapper {
+        padding: 38px 12px 42px;
+        border-radius: 18px;
+    }
+
+    .blog-8 .blog-8-eyebrow {
+        font-size: 9px;
+    }
+
+    .blog-8 .blog-8-title {
+        font-size: 26px;
+    }
+
+    .blog-8 .blog-8-subtitle {
+        font-size: 9px;
+    }
+
+    .blog-8 .blog-8-top {
+        height: 150px;
+    }
+
+    .blog-8 .blog-8-profile {
+        min-height: 145px;
+        padding-bottom: 22px;
+    }
+
+    .blog-8 .blog-8-profile-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .blog-8 .blog-8-name {
+        font-size: 13px;
+    }
+}

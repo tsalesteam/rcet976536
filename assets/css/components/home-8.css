@@ -1,0 +1,169 @@
+.home-8 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.home-8 .home-8-membership {
+    padding: 0;
+    background: transparent;
+}
+
+.home-8 .home-8-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 8px 18px;
+    border-radius: 50px;
+    background: var(--light, #f5f7fa);
+    color: var(--primary, #ce7c6a);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.home-8 .home-8-heading {
+    margin-bottom: 24px;
+    color: var(--text, #222);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 56px;
+}
+
+.home-8 .home-8-description {
+    margin-bottom: 35px;
+    color: var(--text, #666);
+    font-size: 16px;
+    line-height: 30px;
+    max-width: 560px;
+}
+
+.home-8 .home-8-join-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 34px;
+    border-radius: 50px;
+    background: var(--primary, #1e4b45);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .35s ease;
+}
+
+.home-8 .home-8-join-btn:hover {
+    background: var(--secondary, #163832);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.home-8 .home-8-feature-box {
+    margin-bottom: 24px;
+}
+
+.home-8 .home-8-feature {
+    height: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 24px;
+    background: var(--bg, #fff);
+    border: 1px solid var(--border, #e8e8e8);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+    transition: .35s ease;
+}
+
+.home-8 .home-8-feature:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary, #ce7c6a);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, .14);
+}
+
+.home-8 .home-8-feature img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+    filter: none;
+    transition: .35s;
+}
+
+.home-8 .home-8-feature:hover img {
+    transform: scale(1.12);
+}
+
+.home-8 .home-8-feature-box i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: var(--light, #f8f8f8);
+    color: var(--primary, #ce7c6a);
+    font-size: 32px;
+    transition: .35s;
+}
+
+.home-8 .home-8-feature:hover i {
+    background: var(--primary, #ce7c6a);
+    color: #fff;
+}
+
+.home-8 .home-8-feature-title {
+    margin: 0;
+    color: var(--text, #222);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.home-8 .home-8-feature p {
+    margin-top: 12px;
+    color: var(--text, #666);
+    font-size: 15px;
+    line-height: 26px;
+}
+
+@media(max-width:991px) {
+
+    .home-8 {
+        padding: 70px 0;
+    }
+
+    .home-8 .home-8-heading {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-8 {
+        padding: 60px 0;
+    }
+
+    .home-8 .home-8-heading {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .home-8 .home-8-description {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .home-8 .home-8-feature {
+        padding: 30px 20px;
+    }
+
+    .home-8 .home-8-join-btn {
+        width: 100%;
+    }
+
+}

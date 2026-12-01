@@ -1,0 +1,356 @@
+.about-50 {
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+    background: var(--bg, #f6f4f1);
+    color: var(--text, #222);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-50 *,
+.about-50 *::before,
+.about-50 *::after {
+    box-sizing: border-box;
+}
+
+.about-50-section-wrapper {
+    padding: 85px 0;
+}
+
+.about-50-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.about-50-row + .about-50-row {
+    margin-top: 45px;
+}
+
+.about-50-image-column,
+.about-50-content-column {
+    display: flex;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.about-50-image-column {
+    align-items: stretch;
+}
+
+.about-50-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    background: var(--secondary, #222);
+}
+
+.about-50-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.about-50-image-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, .02) 45%,
+        rgba(0, 0, 0, .35) 100%
+    );
+    pointer-events: none;
+}
+
+.about-50-image-wrapper:hover .about-50-img {
+    transform: scale(1.05);
+}
+
+.about-50-image-label {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50px;
+    background: rgba(0, 0, 0, .45);
+    color: var(--light, #fff);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
+}
+
+.about-50-image-label i {
+    color: var(--primary, #b71c1c);
+    font-size: 15px;
+}
+
+.about-50-content-column {
+    align-items: center;
+}
+
+.about-50-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 35px 45px;
+    background: var(--light, #fff);
+}
+
+.about-50-row-reverse .about-50-content {
+    padding-right: 45px;
+    padding-left: 45px;
+}
+
+.about-50-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 11px;
+    color: var(--primary, #b71c1c);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.about-50-subtitle i {
+    font-size: 16px;
+}
+
+.about-50-title {
+    position: relative;
+    margin: 0 0 18px;
+    padding-bottom: 14px;
+    color: var(--text, #222);
+    font-size: 37px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.6px;
+}
+
+.about-50-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 45px;
+    height: 3px;
+    border-radius: 5px;
+    background: var(--primary, #b71c1c);
+}
+
+.about-50-text {
+    margin: 0 0 13px;
+    color: var(--text, #222);
+    opacity: .62;
+    font-size: 11px;
+    line-height: 1.85;
+}
+
+.about-50-text strong {
+    color: var(--text, #222);
+    font-weight: 700;
+}
+
+.about-50-highlight {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border, #e7e2dc);
+    color: var(--text, #222);
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about-50-highlight i {
+    display: flex;
+    flex: 0 0 30px;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(183, 28, 28, .08);
+    color: var(--primary, #b71c1c);
+    font-size: 15px;
+}
+
+@media (max-width: 1199px) {
+    .about-50-section-wrapper {
+        padding: 75px 0;
+    }
+
+    .about-50-image-wrapper {
+        height: 430px;
+    }
+
+    .about-50-content {
+        padding: 30px 35px;
+    }
+
+    .about-50-row-reverse .about-50-content {
+        padding-right: 35px;
+        padding-left: 35px;
+    }
+
+    .about-50-title {
+        font-size: 33px;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-50-section-wrapper {
+        padding: 65px 0;
+    }
+
+    .about-50-image-wrapper {
+        height: 380px;
+    }
+
+    .about-50-content {
+        padding: 25px 28px;
+    }
+
+    .about-50-row-reverse .about-50-content {
+        padding-right: 28px;
+        padding-left: 28px;
+    }
+
+    .about-50-title {
+        font-size: 29px;
+    }
+
+    .about-50-text {
+        font-size: 10px;
+        line-height: 1.75;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-50-section-wrapper {
+        padding: 55px 0;
+    }
+
+    .about-50-row,
+    .about-50-row-reverse {
+        display: flex;
+        flex-direction: column;
+        margin-right: -15px;
+        margin-left: -15px;
+    }
+
+    .about-50-row + .about-50-row {
+        margin-top: 40px;
+    }
+
+    .about-50-image-column,
+    .about-50-content-column {
+        width: 100%;
+    }
+
+    .about-50-row-reverse .about-50-content-column {
+        order: 1;
+    }
+
+    .about-50-row-reverse .about-50-image-column {
+        order: 2;
+    }
+
+    .about-50-image-wrapper {
+        height: 320px;
+    }
+
+    .about-50-content {
+        height: auto;
+        padding: 32px 22px;
+        text-align: center;
+    }
+
+    .about-50-row-reverse .about-50-content {
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+
+    .about-50-title {
+        font-size: 29px;
+    }
+
+    .about-50-title::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .about-50-text {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+
+    .about-50-highlight {
+        justify-content: center;
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-50-section-wrapper {
+        padding: 45px 0;
+    }
+
+    .about-50-row + .about-50-row {
+        margin-top: 30px;
+    }
+
+    .about-50-image-wrapper {
+        height: 260px;
+    }
+
+    .about-50-content {
+        padding: 27px 17px;
+    }
+
+    .about-50-row-reverse .about-50-content {
+        padding-right: 17px;
+        padding-left: 17px;
+    }
+
+    .about-50-subtitle {
+        font-size: 8px;
+    }
+
+    .about-50-title {
+        font-size: 25px;
+    }
+
+    .about-50-text {
+        font-size: 9px;
+    }
+
+    .about-50-image-label {
+        right: 12px;
+        bottom: 12px;
+        padding: 7px 10px;
+        font-size: 7px;
+    }
+
+    .about-50-highlight {
+        font-size: 9px;
+    }
+}

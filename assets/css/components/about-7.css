@@ -1,0 +1,250 @@
+.about-7-section-wrapper {
+    padding: 0 !important;
+}
+
+.about-7 {
+    position: relative;
+    padding: 80px 0;
+    background: var(--bg, #f7f8f9);
+    color: var(--text, #172532);
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.about-7::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    right: -100px;
+    width: 280px;
+    height: 280px;
+    border: 1px solid var(--accent, #c5a46d);
+    border-radius: 50%;
+    opacity: 0.18;
+}
+
+.about-7::after {
+    content: "";
+    position: absolute;
+    bottom: -160px;
+    left: -120px;
+    width: 300px;
+    height: 300px;
+    border: 1px solid var(--primary, #172532);
+    border-radius: 50%;
+    opacity: 0.06;
+}
+
+.about-7 .container {
+    position: relative;
+    z-index: 1;
+}
+
+.about-7-header {
+    max-width: 650px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.about-7-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    color: var(--accent, #c5a46d);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.about-7-title {
+    margin: 0 0 14px;
+    color: var(--text, #172532);
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+}
+
+.about-7-description {
+    max-width: 570px;
+    margin: 0 auto;
+    color: var(--secondary, #6b747d);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-7-partner-list {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.about-7-partner-item {
+    flex: 1 1 130px;
+    max-width: 170px;
+    min-width: 125px;
+}
+
+.about-7-partner-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 105px;
+    padding: 20px;
+    background: var(--light, #ffffff);
+    border: 1px solid var(--border, #e5e8eb);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(23, 37, 50, 0.045);
+    text-decoration: none;
+    transition: 0.35s ease;
+}
+
+.about-7-partner-link img {
+    display: block;
+    width: 100%;
+    height: 58px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: 0.65;
+    transition: 0.35s ease;
+}
+
+.about-7-partner-link:hover {
+    border-color: var(--accent, #c5a46d);
+    background: var(--light, #ffffff);
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(23, 37, 50, 0.09);
+}
+
+.about-7-partner-link:hover img {
+    filter: grayscale(0);
+    opacity: 1;
+    transform: scale(1.04);
+}
+
+@media (max-width: 1199px) {
+    .about-7 {
+        padding: 70px 0;
+    }
+
+    .about-7-header {
+        margin-bottom: 40px;
+    }
+
+    .about-7-title {
+        font-size: 36px;
+    }
+
+    .about-7-partner-list {
+        gap: 14px;
+    }
+
+    .about-7-partner-item {
+        max-width: 155px;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-7 {
+        padding: 65px 0;
+    }
+
+    .about-7-header {
+        margin-bottom: 35px;
+    }
+
+    .about-7-title {
+        font-size: 34px;
+    }
+
+    .about-7-partner-item {
+        flex: 0 0 calc(25% - 14px);
+        max-width: none;
+    }
+
+    .about-7-partner-link {
+        height: 100px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-7 {
+        padding: 55px 0;
+    }
+
+    .about-7-header {
+        margin-bottom: 30px;
+        padding: 0 10px;
+    }
+
+    .about-7-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .about-7-title {
+        margin-bottom: 12px;
+        font-size: 30px;
+    }
+
+    .about-7-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .about-7-partner-list {
+        gap: 12px;
+    }
+
+    .about-7-partner-item {
+        flex: 0 0 calc(33.333% - 8px);
+    }
+
+    .about-7-partner-link {
+        height: 90px;
+        padding: 15px;
+        border-radius: 13px;
+    }
+
+    .about-7-partner-link img {
+        height: 52px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-7 {
+        padding: 48px 0;
+    }
+
+    .about-7-title {
+        font-size: 27px;
+    }
+
+    .about-7-description {
+        font-size: 12px;
+    }
+
+    .about-7-partner-list {
+        gap: 10px;
+    }
+
+    .about-7-partner-item {
+        flex: 0 0 calc(50% - 5px);
+    }
+
+    .about-7-partner-link {
+        height: 82px;
+        padding: 14px;
+    }
+
+    .about-7-partner-link img {
+        height: 48px;
+    }
+}

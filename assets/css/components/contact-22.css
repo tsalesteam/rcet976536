@@ -1,0 +1,381 @@
+.contact-22 {
+    padding: 80px 0;
+    background: var(--bg, #f7f9fc);
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-22 * {
+    box-sizing: border-box;
+}
+
+.contact-22 .contact-22-header {
+    max-width: 760px;
+    margin-bottom: 42px;
+}
+
+.contact-22 .contact-22-badge,
+.contact-22 .contact-22-info-label,
+.contact-22 .contact-22-form-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--primary, #0b1c3f);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.contact-22 .contact-22-badge i,
+.contact-22 .contact-22-info-label i,
+.contact-22 .contact-22-form-label i {
+    font-size: 16px;
+}
+
+.contact-22 .contact-22-title {
+    max-width: 700px;
+    margin: 10px 0 12px;
+    color: var(--text, #0b1c3f);
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.contact-22 .contact-22-sub {
+    max-width: 650px;
+    margin: 0;
+    color: #707070;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-22 .contact-22-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin: 0 -8px;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--bg, #fff);
+    box-shadow: 0 20px 55px rgba(0, 0, 0, .08);
+}
+
+.contact-22 .contact-22-info-column,
+.contact-22 .contact-22-form-column {
+    display: flex;
+    padding: 0;
+}
+
+.contact-22 .contact-22-info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 42px;
+    background: var(--primary, #0b1c3f);
+    color: #fff;
+}
+
+.contact-22 .contact-22-info-label {
+    color: var(--accent, #fff);
+    opacity: .8;
+}
+
+.contact-22 .contact-22-info-title {
+    margin: 10px 0 10px;
+    color: #fff;
+    font-size: 27px;
+    line-height: 1.35;
+    font-weight: 700;
+}
+
+.contact-22 .contact-22-info-text {
+    margin: 0 0 27px;
+    color: rgba(255, 255, 255, .72);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.contact-22 .contact-22-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-22 .contact-22-info-item {
+    display: grid;
+    grid-template-columns: 38px 1fr;
+    align-items: center;
+    gap: 12px;
+    min-height: 64px;
+    padding: 11px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .07);
+    transition: .25s ease;
+}
+
+.contact-22 .contact-22-info-item:hover {
+    background: rgba(255, 255, 255, .12);
+    transform: translateY(-2px);
+}
+
+.contact-22 .contact-22-info-item > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .1);
+    color: var(--accent, #fff);
+    font-size: 17px;
+}
+
+.contact-22 .contact-22-info-item > div {
+    min-width: 0;
+}
+
+.contact-22 .contact-22-info-item span {
+    display: block;
+    margin-bottom: 3px;
+    color: rgba(255, 255, 255, .5);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.contact-22 .contact-22-info-item p {
+    margin: 0;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.contact-22 .contact-22-trust {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 25px;
+    color: rgba(255, 255, 255, .7);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.contact-22 .contact-22-trust i {
+    color: var(--accent, #fff);
+    font-size: 16px;
+}
+
+.contact-22 .contact-22-form-column {
+    background: var(--bg, #fff);
+}
+
+.contact-22 .contact-22-form-box {
+    width: 100%;
+    padding: 42px;
+}
+
+.contact-22 .contact-22-form-label {
+    color: var(--primary, #0b1c3f);
+}
+
+.contact-22 .contact-22-form-title {
+    margin: 10px 0 8px;
+    color: var(--text, #0b1c3f);
+    font-size: 27px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.contact-22 .contact-22-form-text {
+    margin: 0 0 27px;
+    color: #707070;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.contact-22 .contact-22-form .row {
+    margin: 0 -6px;
+}
+
+.contact-22 .contact-22-form [class*="col-"] {
+    padding: 0 6px;
+}
+
+.contact-22 .contact-22-field {
+    position: relative;
+    margin-bottom: 13px;
+}
+
+.contact-22 .contact-22-field > i {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    z-index: 2;
+    color: var(--primary, #0b1c3f);
+    font-size: 16px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.contact-22 .contact-22-message-field > i {
+    top: 17px;
+    transform: none;
+}
+
+.contact-22 .contact-22-input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px 0 42px;
+    border: 1px solid var(--border, #dce3eb);
+    border-radius: 10px;
+    background: var(--light, #fafbfc);
+    color: var(--text, #222);
+    font-size: 12px;
+    box-shadow: none;
+    outline: none;
+    transition: .25s ease;
+}
+
+.contact-22 textarea.contact-22-input {
+    height: 125px;
+    padding: 14px 15px 14px 42px;
+    resize: vertical;
+}
+
+.contact-22 .contact-22-input:focus {
+    border-color: var(--primary, #0b1c3f);
+    background: var(--bg, #fff);
+    box-shadow: 0 0 0 3px rgba(11, 28, 63, .07);
+}
+
+.contact-22 .contact-22-input::placeholder {
+    color: #999;
+}
+
+.contact-22 .contact-22-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 46px;
+    margin-top: 4px;
+    padding: 0 23px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--primary, #0b1c3f);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .25s ease;
+}
+
+.contact-22 .contact-22-submit i {
+    font-size: 16px;
+    transition: transform .25s ease;
+}
+
+.contact-22 .contact-22-submit:hover {
+    background: var(--secondary, #08142f);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .14);
+}
+
+.contact-22 .contact-22-submit:hover i {
+    transform: translateX(3px);
+}
+
+.contact-22 .form-message {
+    min-height: 18px;
+    margin: 10px 0 0;
+    font-size: 11px;
+}
+
+@media (max-width: 991px) {
+    .contact-22 {
+        padding: 70px 0;
+    }
+
+    .contact-22 .contact-22-title {
+        font-size: 35px;
+    }
+
+    .contact-22 .contact-22-info,
+    .contact-22 .contact-22-form-box {
+        padding: 32px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-22 {
+        padding: 60px 0;
+    }
+
+    .contact-22 .contact-22-header {
+        margin-bottom: 32px;
+    }
+
+    .contact-22 .contact-22-title {
+        font-size: 30px;
+    }
+
+    .contact-22 .contact-22-sub {
+        font-size: 12px;
+    }
+
+    .contact-22 .contact-22-box {
+        display: block;
+        border-radius: 20px;
+    }
+
+    .contact-22 .contact-22-info-column,
+    .contact-22 .contact-22-form-column {
+        display: block;
+        width: 100%;
+    }
+
+    .contact-22 .contact-22-info {
+        padding: 30px 22px;
+    }
+
+    .contact-22 .contact-22-form-box {
+        padding: 30px 22px;
+    }
+
+    .contact-22 .contact-22-info-title,
+    .contact-22 .contact-22-form-title {
+        font-size: 24px;
+    }
+
+    .contact-22 .contact-22-submit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-22 .contact-22-info,
+    .contact-22 .contact-22-form-box {
+        padding: 24px 18px;
+    }
+
+    .contact-22 .contact-22-title {
+        font-size: 27px;
+    }
+
+    .contact-22 .contact-22-info-item {
+        grid-template-columns: 36px 1fr;
+        gap: 10px;
+        min-height: 62px;
+        padding: 11px;
+    }
+
+    .contact-22 .contact-22-info-item > i {
+        width: 36px;
+        height: 36px;
+    }
+}

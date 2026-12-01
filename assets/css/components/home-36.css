@@ -1,0 +1,294 @@
+.section-wrapper.home-36 {
+    padding: 85px 0 !important;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.home-36 .home-36-container {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.home-36 .home-36-row {
+    display: flex;
+    align-items: stretch;
+    margin: 0;
+}
+
+.home-36 .home-36-image-column,
+.home-36 .home-36-content-column {
+    display: flex;
+    padding: 0;
+}
+
+.home-36 .home-36-left-section {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    overflow: hidden;
+    border-radius: 28px 0 0 28px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.home-36 .home-36-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, .02), rgba(0, 0, 0, .2));
+}
+
+.home-36 .home-36-image-badge {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, .14);
+    color: var(--light, #fff);
+    font-size: 12px;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+
+.home-36 .home-36-image-badge i {
+    color: var(--primary, #34c6b2);
+    font-size: 18px;
+}
+
+.home-36 .home-36-right-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    min-height: 560px;
+    padding: 65px 70px;
+    border: 1px solid var(--border, #e8edf3);
+    border-left: 0;
+    border-radius: 0 28px 28px 0;
+    background: var(--light, #fff);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .07);
+}
+
+.home-36 .home-36-right-section::before {
+    content: "";
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 4px;
+    height: 70px;
+    border-radius: 0 10px 10px 0;
+    background: var(--primary, #34c6b2);
+}
+
+.home-36 .home-36-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+    color: var(--primary, #34c6b2);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.home-36 .home-36-eyebrow i {
+    font-size: 18px;
+}
+
+.home-36 .home-36-right-section h2 {
+    max-width: 600px;
+    margin: 0 0 22px;
+    color: var(--text, #2c2c2c);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.home-36 .home-36-right-section p {
+    max-width: 580px;
+    margin: 0 0 15px;
+    color: var(--text, #666);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.home-36 .home-36-right-section p:last-of-type {
+    margin-bottom: 0;
+}
+
+.home-36 .home-36-btn-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    gap: 10px;
+    min-width: 170px;
+    margin-top: 28px;
+    padding: 14px 26px;
+    border-radius: 50px;
+    background: var(--primary, #34c6b2);
+    color: var(--light, #fff);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.home-36 .home-36-btn-custom i {
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.home-36 .home-36-btn-custom:hover {
+    background: var(--secondary, #28a994);
+    color: var(--light, #fff);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(52, 198, 178, .22);
+}
+
+.home-36 .home-36-btn-custom:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 1199px) {
+    .section-wrapper.home-36 {
+        padding: 75px 0 !important;
+    }
+
+    .home-36 .home-36-left-section,
+    .home-36 .home-36-right-section {
+        min-height: 500px;
+    }
+
+    .home-36 .home-36-right-section {
+        padding: 55px 50px;
+    }
+
+    .home-36 .home-36-right-section h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 991px) {
+    .section-wrapper.home-36 {
+        padding: 65px 0 !important;
+    }
+
+    .home-36 .home-36-row {
+        display: block;
+    }
+
+    .home-36 .home-36-image-column,
+    .home-36 .home-36-content-column {
+        display: block;
+        width: 100%;
+    }
+
+    .home-36 .home-36-left-section {
+        min-height: 430px;
+        border-radius: 26px 26px 0 0;
+    }
+
+    .home-36 .home-36-right-section {
+        min-height: auto;
+        padding: 50px 45px;
+        border: 1px solid var(--border, #e8edf3);
+        border-top: 0;
+        border-radius: 0 0 26px 26px;
+    }
+
+    .home-36 .home-36-right-section::before {
+        top: 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    .section-wrapper.home-36 {
+        padding: 55px 0 !important;
+    }
+
+    .home-36 .home-36-left-section {
+        min-height: 320px;
+        border-radius: 22px 22px 0 0;
+    }
+
+    .home-36 .home-36-image-badge {
+        left: 20px;
+        bottom: 20px;
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .home-36 .home-36-right-section {
+        padding: 40px 28px;
+        border-radius: 0 0 22px 22px;
+    }
+
+    .home-36 .home-36-right-section::before {
+        top: 30px;
+        width: 3px;
+        height: 55px;
+    }
+
+    .home-36 .home-36-eyebrow {
+        font-size: 11px;
+    }
+
+    .home-36 .home-36-right-section h2 {
+        font-size: 31px;
+        line-height: 1.3;
+    }
+
+    .home-36 .home-36-right-section p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-wrapper.home-36 {
+        padding: 45px 0 !important;
+    }
+
+    .home-36 .home-36-left-section {
+        min-height: 270px;
+    }
+
+    .home-36 .home-36-image-badge {
+        left: 15px;
+        bottom: 15px;
+        gap: 6px;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .home-36 .home-36-image-badge i {
+        font-size: 16px;
+    }
+
+    .home-36 .home-36-right-section {
+        padding: 35px 22px;
+    }
+
+    .home-36 .home-36-right-section h2 {
+        font-size: 27px;
+    }
+
+    .home-36 .home-36-right-section p {
+        font-size: 13px;
+    }
+
+    .home-36 .home-36-btn-custom {
+        width: 100%;
+        margin-top: 24px;
+    }
+}

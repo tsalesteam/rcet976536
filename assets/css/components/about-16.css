@@ -1,0 +1,152 @@
+.about-16 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-16 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.about-16.section-wrapper {
+    padding: 80px 15px;
+    background: var(--bg, #fff);
+}
+
+.about-16 .about-box {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 30px;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, .06);
+}
+
+.about-16 .about-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.about-16 .about-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    transform: scale(1.08);
+    transition: transform .5s ease;
+    clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+}
+
+.about-16 .about-box:hover .about-img img {
+    transform: scale(1);
+}
+
+.about-16 .about-content {
+    padding: 40px;
+}
+
+.about-16 .about-content h2 {
+    margin-bottom: 20px;
+    color: var(--text, #1d1d1f);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+    opacity: 0;
+    transform: scale(.85);
+    transform-origin: center;
+}
+
+.about-16 .about-content p {
+    margin-bottom: 16px;
+    color: #666;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.about-16 .about-rating {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border, #e8edf3);
+}
+
+.about-16 .about-rating .value {
+    color: var(--text, #222);
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.about-16 .about-rating .label {
+    margin-top: 6px;
+    color: #888;
+    font-size: 13px;
+    line-height: 22px;
+}
+
+.about-16 .about-stars {
+    color: var(--accent, #f5a623);
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.about-16 .about-reviews {
+    margin-left: 8px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media(max-width:991px) {
+
+    .about-16 {
+        padding: 70px 0;
+    }
+
+    .about-16 .about-content {
+        padding: 35px;
+    }
+
+    .about-16 .about-content h2 {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .about-16 {
+        padding: 60px 0;
+    }
+
+    .about-16.section-wrapper {
+        padding: 60px 15px;
+    }
+
+    .about-16 .about-box,
+    .about-16 .about-img,
+    .about-16 .about-img img {
+        border-radius: 24px;
+    }
+
+    .about-16 .about-content {
+        padding: 28px 22px;
+    }
+
+    .about-16 .about-content h2 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .about-16 .about-rating {
+        gap: 14px;
+    }
+
+    .about-16 .about-rating .value {
+        font-size: 30px;
+    }
+
+}

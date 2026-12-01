@@ -1,0 +1,267 @@
+/* services-26 */
+.services-26 {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0;
+    background: var(--text, #0d0d0d);
+    color: var(--light, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.services-26 * {
+    box-sizing: border-box;
+}
+
+.services-26 .services-26-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.services-26 .services-26-column {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.services-26 .services-26-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 475px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .035);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .3);
+    transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+
+.services-26 .services-26-card:hover {
+    border-color: rgba(255, 255, 255, .18);
+    transform: translateY(-7px);
+    box-shadow: 0 25px 55px rgba(0, 0, 0, .42);
+}
+
+.services-26 .services-26-img {
+    position: relative;
+    width: 100%;
+    height: 245px;
+    overflow: hidden;
+}
+
+.services-26 .services-26-img::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 40%,
+        rgba(0, 0, 0, .45) 100%
+    );
+    content: "";
+    pointer-events: none;
+}
+
+.services-26 .services-26-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.services-26 .services-26-card:hover .services-26-img img {
+    transform: scale(1.07);
+}
+
+.services-26 .services-26-icon {
+    position: absolute;
+    right: 20px;
+    bottom: 18px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 12px;
+    background: var(--primary, #ff5a1f);
+    color: var(--light, #fff);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+}
+
+.services-26 .services-26-icon i {
+    font-size: 21px;
+}
+
+.services-26 .services-26-content {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 27px 28px 25px;
+}
+
+.services-26 .services-26-number {
+    position: absolute;
+    top: 25px;
+    right: 27px;
+    color: rgba(255, 255, 255, .14);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.services-26 .services-26-content h3 {
+    margin: 0 60px 12px 0;
+    color: var(--light, #fff);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.services-26 .services-26-content p {
+    margin: 0;
+    color: rgba(255, 255, 255, .58);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.services-26 .services-26-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    margin-top: auto;
+    padding-top: 22px;
+    color: var(--light, #fff);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .6px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color .3s ease;
+}
+
+.services-26 .services-26-btn i {
+    color: var(--primary, #ff5a1f);
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.services-26 .services-26-btn:hover {
+    color: var(--primary, #ff5a1f);
+}
+
+.services-26 .services-26-btn:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 1199px) {
+    .services-26 {
+        padding: 75px 0;
+    }
+
+    .services-26 .services-26-card {
+        min-height: 455px;
+    }
+
+    .services-26 .services-26-img {
+        height: 225px;
+    }
+
+    .services-26 .services-26-content {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 991px) {
+    .services-26 {
+        padding: 70px 0;
+    }
+
+    .services-26 .services-26-card {
+        min-height: 440px;
+    }
+
+    .services-26 .services-26-img {
+        height: 215px;
+    }
+
+    .services-26 .services-26-content h3 {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 767px) {
+    .services-26 {
+        padding: 60px 0;
+    }
+
+    .services-26 .services-26-column {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .services-26 .services-26-card {
+        min-height: 430px;
+        border-radius: 17px;
+    }
+
+    .services-26 .services-26-img {
+        height: 220px;
+    }
+
+    .services-26 .services-26-content {
+        padding: 23px;
+    }
+
+    .services-26 .services-26-content p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-26 {
+        padding: 50px 0;
+    }
+
+    .services-26 .services-26-card {
+        min-height: 410px;
+        border-radius: 15px;
+    }
+
+    .services-26 .services-26-img {
+        height: 200px;
+    }
+
+    .services-26 .services-26-icon {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+
+    .services-26 .services-26-icon i {
+        font-size: 19px;
+    }
+
+    .services-26 .services-26-content {
+        padding: 21px 20px;
+    }
+
+    .services-26 .services-26-number {
+        top: 20px;
+        right: 20px;
+        font-size: 24px;
+    }
+
+    .services-26 .services-26-content h3 {
+        font-size: 18px;
+    }
+
+    .services-26 .services-26-content p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+}

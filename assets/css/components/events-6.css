@@ -1,0 +1,143 @@
+/* events-6 */
+
+.events-6 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+}
+
+.events-6 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.events-6 .section-header {
+    margin-bottom: 50px;
+}
+
+.events-6-title {
+    margin: 0 0 12px;
+    color: var(--text, #222);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.events-6-subtitle {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.events-6 .event-item {
+    margin-bottom: 30px;
+}
+
+.events-6-card {
+    overflow: hidden;
+    border: 1px solid var(--border, #e0e0e0);
+    border-radius: 18px;
+    background: var(--bg, #fff);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.events-6-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+}
+
+.events-6-image {
+    overflow: hidden;
+}
+
+.events-6-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform .45s ease;
+}
+
+.events-6-card:hover .events-6-image img {
+    transform: scale(1.06);
+}
+
+.events-6-content {
+    padding: 24px;
+    text-align: center;
+}
+
+.events-6-event-name {
+    margin: 0 0 10px;
+    color: var(--text, #333);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.events-6-artist {
+    margin-bottom: 8px;
+    color: #777;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.events-6-date {
+    margin-bottom: 18px;
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.events-6-button {
+    display: inline-block;
+    padding: 11px 26px;
+    border: none;
+    border-radius: 30px;
+    background: var(--primary, #ff5a5f);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.events-6-button:hover {
+    background: var(--secondary, #e04848);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media(max-width:991px) {
+
+    .events-6 {
+        padding: 70px 0;
+    }
+
+    .events-6-title {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .events-6 {
+        padding: 60px 0;
+    }
+
+    .events-6-title {
+        font-size: 30px;
+    }
+
+    .events-6-subtitle {
+        font-size: 14px;
+    }
+
+    .events-6-event-name {
+        font-size: 20px;
+    }
+
+    .events-6-artist {
+        font-size: 14px;
+    }
+
+}

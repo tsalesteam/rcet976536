@@ -1,0 +1,154 @@
+.home-54 {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background: var(--bg, #000);
+}
+
+.home-54 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.home-54 .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80") center center/cover no-repeat;
+    will-change: transform;
+    transition: transform .8s ease;
+}
+
+.home-54:hover .hero-bg {
+    transform: scale(1.05);
+}
+
+.home-54 .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .30);
+    pointer-events: none;
+}
+
+.home-54 .hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.home-54 h1 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(52px, 6vw, 110px);
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+.home-54 .btn-start {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 38px;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all .35s ease;
+}
+
+.home-54 .btn-start:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+.home-54 .social-icons {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    z-index: 2;
+}
+
+.home-54 .social-icons a {
+    margin-left: 14px;
+    color: #fff;
+    font-size: 18px;
+    transition: all .3s ease;
+}
+
+.home-54 .social-icons a:hover {
+    color: var(--primary, #ffffff);
+    transform: translateY(-2px);
+}
+
+.home-54 .caption {
+    position: absolute;
+    left: 25px;
+    bottom: 25px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 13px;
+    letter-spacing: 1px;
+    z-index: 2;
+}
+
+.home-54 .next-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--light, #f4f4f4);
+}
+
+@media(max-width:991px) {
+
+    .home-54 h1 {
+        font-size: 64px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-53-text-overlay {
+        padding: 20px;
+    }
+
+    .home-53-text-overlay h1 {
+        font-size: 42px;
+    }
+
+    .home-53-text-overlay p {
+        font-size: 16px;
+    }
+
+    .home-54 h1 {
+        font-size: 42px;
+        line-height: 1.2;
+    }
+
+    .home-54 .btn-start {
+        padding: 13px 30px;
+    }
+
+    .home-54 .caption {
+        left: 15px;
+        bottom: 15px;
+        font-size: 12px;
+    }
+
+    .home-54 .social-icons {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}

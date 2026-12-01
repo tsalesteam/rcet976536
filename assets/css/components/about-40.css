@@ -1,0 +1,158 @@
+/* about-40 */
+.about-40 {
+    margin: 0;
+    padding: 80px 0;
+    background: var(--bg, #fff);
+}
+
+.about-40 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.about-40 .about-40-left {
+    margin-top: 50px;
+}
+
+.about-40 .about-40-title {
+    margin: 0;
+    color: var(--text, #222);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: transform .4s ease;
+}
+
+.about-40 .about-40-title span.gradient {
+    display: inline-block;
+    font-size: 70px;
+    background: linear-gradient(90deg, var(--primary, #a259ff), var(--secondary, #f24e1e), #ff7262, var(--accent, #ffc107));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-40 .about-40-title:hover {
+    transform: rotateX(5deg) rotateY(-5deg) scale(1.02);
+}
+
+.about-40 .about-40-subtitle {
+    margin: 22px 0;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.about-40 .about-40-btn {
+    margin-top: 25px;
+}
+
+.about-40 .about-40-btn .btn-call {
+    display: inline-block;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 50px;
+    background: var(--text, #000);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.about-40 .about-40-btn .btn-call:hover {
+    background: #333;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.about-40 .about-40-btn .btn-cv {
+    display: inline-block;
+    margin-left: 15px;
+    color: var(--text, #222);
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+.about-40 .about-40-btn .btn-cv:hover {
+    color: var(--primary, #a259ff);
+}
+
+.about-40 .about-40-btn .btn-cv:after {
+    content: "→";
+    margin-left: 6px;
+}
+
+.about-40 .about-40-img {
+    display: inline-block;
+    perspective: 1000px;
+}
+
+.about-40 .about-40-img img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    filter: grayscale(100%);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+    transform-style: preserve-3d;
+    transition: transform .8s ease, filter .8s ease, box-shadow .4s ease;
+}
+
+.about-40:hover .about-40-img img {
+    filter: grayscale(0);
+    transform: rotateY(10deg) scale(1.05);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, .20);
+}
+
+@media(max-width:991px) {
+
+    .about-40 {
+        padding: 70px 0;
+    }
+
+    .about-40 .about-40-title {
+        font-size: 36px;
+    }
+
+    .about-40 .about-40-title span.gradient {
+        font-size: 56px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .about-40 {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .about-40 .about-40-left {
+        margin-top: 0;
+    }
+
+    .about-40 .about-40-title {
+        font-size: 30px;
+    }
+
+    .about-40 .about-40-title span.gradient {
+        font-size: 42px;
+    }
+
+    .about-40 .about-40-subtitle {
+        font-size: 16px;
+    }
+
+    .about-40 .about-40-img {
+        margin-top: 30px;
+    }
+
+    .about-40 .about-40-btn .btn-cv {
+        margin: 15px 0 0;
+    }
+
+}

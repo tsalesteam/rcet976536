@@ -1,0 +1,184 @@
+.pricing-5 {
+    padding: 80px 0;
+    background: var(--secondary, #070d27);
+    font-family: "Poppins", sans-serif;
+}
+
+.pricing-5.section-wrapper {
+    background: var(--secondary, #070d27);
+}
+
+.pricing-5 .pricing-5-container {
+    padding: 0 15px;
+    color: #fff;
+}
+
+.pricing-5 .pricing-5-heading {
+    margin-bottom: 35px;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+}
+
+.pricing-5 .pricing-5-toggle {
+    margin-bottom: 50px;
+}
+
+.pricing-5 .pricing-5-btn {
+    padding: 12px 26px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, .08);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .35s ease;
+}
+
+.pricing-5 .pricing-5-btn.active {
+    background: var(--primary, #1d58ff);
+}
+
+.pricing-5 .pricing-5-btn:hover {
+    background: var(--primary, #1d58ff);
+}
+
+.pricing-5 .pricing-5-row {
+    margin-top: 20px;
+}
+
+.pricing-5 .pricing-5-card {
+    height: 100%;
+    padding: 40px 30px;
+    margin-bottom: 30px;
+    background: #0d1434;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 28px;
+    color: rgba(255, 255, 255, .82);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .25);
+    transition: .35s ease;
+}
+
+.pricing-5 .pricing-5-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary, #1d58ff);
+}
+
+.pricing-5 .pricing-5-card.featured {
+    background: linear-gradient(180deg, #23307a, #0d1434);
+    border-color: var(--primary, #3a48c2);
+}
+
+.pricing-5 .pricing-5-badge {
+    margin-bottom: 22px;
+    color: var(--accent, #53a9ff);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pricing-5 .pricing-5-price {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.pricing-5 .pricing-5-price span {
+    font-size: 15px;
+    color: rgba(255, 255, 255, .65);
+}
+
+.pricing-5 .pricing-5-desc {
+    margin-bottom: 24px;
+    color: rgba(255, 255, 255, .68);
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.pricing-5 .pricing-5-features {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pricing-5 .pricing-5-features li {
+    position: relative;
+    margin-bottom: 16px;
+    padding-left: 28px;
+    color: rgba(255, 255, 255, .82);
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.pricing-5 .pricing-5-features li:before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: var(--accent, #40f7ff);
+    font-weight: 700;
+}
+
+.pricing-5 .pricing-5-btn-card {
+    width: 100%;
+    margin-top: 30px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    background: var(--primary, #1d58ff);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .35s ease;
+}
+
+.pricing-5 .pricing-5-btn-card.featured {
+    background: var(--accent, #28ffcf);
+    color: #111;
+}
+
+.pricing-5 .pricing-5-btn-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .25);
+}
+
+.pricing-5 .pricing-5-offer {
+    margin-top: 15px;
+    color: #ffe46b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media(max-width:991px) {
+
+    .pricing-5 {
+        padding: 70px 0;
+    }
+
+    .pricing-5 .pricing-5-heading {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .pricing-5 {
+        padding: 60px 0;
+    }
+
+    .pricing-5 .pricing-5-heading {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .pricing-5 .pricing-5-btn {
+        margin: 5px;
+    }
+
+}

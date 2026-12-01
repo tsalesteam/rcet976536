@@ -1,0 +1,192 @@
+.home-56 {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 80px 20px;
+    overflow: hidden;
+    background: var(--bg, #111);
+    view-timeline: --home56-section;
+    font-family: "Poppins", sans-serif;
+}
+
+.home-56 * {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Content */
+
+.home-56 .home-56-content {
+    position: relative;
+    z-index: 2;
+    width: 900px;
+    max-width: 100%;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.home-56 .home-56-content p {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(30px, 5vw, 78px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+}
+
+/* Text Animation */
+
+.home-56 .home-56-content p span {
+    display: inline;
+    color: #fff;
+    opacity: .18;
+    transition:
+        opacity .35s ease,
+        color .35s ease;
+    animation: home56-highlight both ease-in-out;
+    animation-timeline: view();
+}
+
+@keyframes home56-highlight {
+
+    50% {
+        opacity: 1;
+        color: var(--primary, #fff);
+    }
+
+}
+
+/* Individual Text Timing */
+
+.home-56 .home-56-content p span:nth-of-type(1) {
+    animation-range: cover 10% cover 45%;
+}
+
+.home-56 .home-56-content p span:nth-of-type(2) {
+    animation-range: cover 30% cover 60%;
+}
+
+.home-56 .home-56-content p span:nth-of-type(3) {
+    animation-range: cover 45% cover 85%;
+}
+
+.home-56 .home-56-content p span:nth-of-type(4) {
+    animation-range: cover 75% cover 120%;
+}
+
+/* Background Video */
+
+.home-56 .home-56-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 0;
+    opacity: .28;
+    filter: saturate(.2) brightness(.45);
+    pointer-events: none;
+}
+
+/* Video Scroll Fade */
+
+@supports (animation-timeline: view()) {
+
+    .home-56 .home-56-video {
+        opacity: 0;
+        animation:
+            home56-fade-in both linear,
+            home56-fade-out both linear;
+        animation-timeline: --home56-section;
+        animation-range:
+            entry 10% entry 25%,
+            exit 10% exit 25%;
+    }
+
+    @keyframes home56-fade-in {
+
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: .35;
+        }
+
+    }
+
+    @keyframes home56-fade-out {
+
+        from {
+            opacity: .35;
+        }
+
+        to {
+            opacity: 0;
+        }
+
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .home-56 {
+        min-height: 90vh;
+        padding: 70px 20px;
+    }
+
+    .home-56 .home-56-content {
+        width: 750px;
+    }
+
+    .home-56 .home-56-content p {
+        font-size: clamp(32px, 6vw, 60px);
+        line-height: 1.18;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .home-56 {
+        min-height: 100vh;
+        padding: 60px 15px;
+    }
+
+    .home-56 .home-56-content {
+        padding: 0 10px;
+    }
+
+    .home-56 .home-56-content p {
+        font-size: clamp(30px, 8vw, 48px);
+        line-height: 1.22;
+        letter-spacing: -1px;
+    }
+
+    .home-56 .home-56-video {
+        opacity: .3;
+        filter: saturate(.25) brightness(.4);
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .home-56 {
+        padding: 50px 12px;
+    }
+
+    .home-56 .home-56-content p {
+        font-size: 30px;
+        line-height: 1.25;
+    }
+
+}

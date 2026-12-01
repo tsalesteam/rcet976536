@@ -1,0 +1,154 @@
+/* about-66 */
+.about-66 {
+    padding: 80px 0;
+    background: var(--bg, #f4f7f8);
+}
+
+.about-66 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.about-66-subtitle {
+    margin-bottom: 10px;
+    color: var(--primary, #ed9209);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-66-title {
+    margin: 0 0 20px;
+    color: var(--text, #1f2937);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-66-text {
+    margin-bottom: 30px;
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-66-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: var(--primary, #ed9209);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.about-66-btn:hover {
+    background: var(--secondary, #34a97c);
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .15);
+}
+
+.about-66-images {
+    display: flex;
+    gap: 20px;
+}
+
+.about-66-img {
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .10);
+}
+
+.about-66-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.about-66-img:hover img {
+    transform: scale(1.05);
+}
+
+.about-66-img-lg {
+    width: 52%;
+    height: 320px;
+}
+
+.about-66-img-sm {
+    width: 48%;
+    height: 320px;
+}
+
+.about-66-info {
+    margin-top: 60px;
+}
+
+.about-66-box {
+    margin-bottom: 30px;
+    transition: transform .35s ease;
+}
+
+.about-66-box:hover {
+    transform: translateY(-5px);
+}
+
+.about-66-box h4 {
+    margin: 0 0 10px;
+    color: var(--text, #1f2937);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about-66-box p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about-66-icon {
+    margin-bottom: 10px;
+    color: var(--primary, #ed9209);
+    font-size: 26px;
+}
+
+@media(max-width:991px) {
+
+    .about-66 {
+        padding: 70px 0;
+    }
+
+    .about-66-title {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .about-66 {
+        padding: 60px 0;
+    }
+
+    .about-66-title {
+        font-size: 30px;
+    }
+
+    .about-66-images {
+        display: block;
+    }
+
+    .about-66-img-lg,
+    .about-66-img-sm {
+        width: 100%;
+        height: 260px;
+        margin-bottom: 20px;
+    }
+
+}

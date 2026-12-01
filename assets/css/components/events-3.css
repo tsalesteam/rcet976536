@@ -1,0 +1,363 @@
+.events-3 {
+    padding: 90px 0;
+    background: var(--bg, #fff);
+    color: var(--text, #222);
+}
+
+.events-3 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.events-3-main {
+    display: flex;
+    align-items: center;
+}
+
+.events-3-left,
+.events-3-right {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.events-3 .section-title {
+    padding-right: 35px;
+}
+
+.events-3 .section-title small {
+    display: inline-block;
+    margin-bottom: 17px;
+    padding-left: 13px;
+    border-left: 3px solid var(--accent, #ff9c07);
+    color: var(--accent, #ff9c07);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.events-3 h2 {
+    margin: 0 0 20px;
+    color: var(--text, #222);
+    font-size: 41px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -.5px;
+}
+
+.events-3 h2 span {
+    color: var(--accent, #ff9c07);
+}
+
+.events-3 .section-title > p {
+    max-width: 390px;
+    margin: 0;
+    color: #707070;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.events-3 .see-more {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 28px;
+    color: var(--text, #222);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.events-3 .see-more:hover {
+    color: var(--accent, #ff9c07);
+}
+
+.events-3 .see-more i {
+    width: 38px;
+    height: 38px;
+    margin-left: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--accent, #ff9c07);
+    color: #fff;
+    font-size: 17px;
+    transition: all .3s ease;
+}
+
+.events-3 .see-more:hover i {
+    transform: translate(3px, -3px);
+}
+
+.events-3-cards {
+    margin-left: -7px;
+    margin-right: -7px;
+}
+
+.events-3-cards > div {
+    padding-left: 7px;
+    padding-right: 7px;
+}
+
+.events-3 .event-card {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #111;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .10);
+}
+
+.events-3 .event-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.events-3 .event-card:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, .85) 0%,
+        rgba(0, 0, 0, .15) 55%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    pointer-events: none;
+}
+
+.events-3 .event-card:hover img {
+    transform: scale(1.07);
+}
+
+.events-3 .event-info {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 22px 20px;
+    color: #fff;
+}
+
+.events-3 .event-info h4 {
+    margin: 0 0 7px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.events-3 .event-info p {
+    margin: 0;
+    color: rgba(255, 255, 255, .75);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all .35s ease;
+}
+
+.events-3 .event-card:hover .event-info p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.events-3 .social-icons {
+    display: flex;
+    gap: 6px;
+    margin-top: 13px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all .35s ease .04s;
+}
+
+.events-3 .event-card:hover .social-icons {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.events-3 .social-icons a {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .08);
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.events-3 .social-icons a:hover {
+    border-color: var(--accent, #ff9c07);
+    background: var(--accent, #ff9c07);
+    color: #fff;
+}
+
+.events-3 .carousel-nav {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.events-3 .carousel-nav > i {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2e2e2;
+    border-radius: 50%;
+    color: #444;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.events-3 .carousel-nav > i:hover {
+    border-color: var(--accent, #ff9c07);
+    background: var(--accent, #ff9c07);
+    color: #fff;
+}
+
+.events-3 .progress-bar {
+    width: 100px;
+    height: 3px;
+    margin-left: 8px;
+    border-radius: 10px;
+    background: var(--accent, #ff9c07);
+}
+
+@media (max-width: 991px) {
+    .events-3 {
+        padding: 70px 0;
+    }
+
+    .events-3 .section-title {
+        padding-right: 15px;
+    }
+
+    .events-3 h2 {
+        font-size: 34px;
+    }
+
+    .events-3 .event-card {
+        height: 300px;
+    }
+
+    .events-3 .event-info {
+        padding: 18px 15px;
+    }
+
+    .events-3 .event-info h4 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 767px) {
+    .events-3 {
+        padding: 60px 0;
+    }
+
+    .events-3-main {
+        display: block;
+    }
+
+    .events-3-left,
+    .events-3-right {
+        width: 100%;
+    }
+
+    .events-3 .section-title {
+        padding-right: 0;
+        margin-bottom: 35px;
+    }
+
+    .events-3 h2 {
+        font-size: 30px;
+    }
+
+    .events-3 .section-title > p {
+        max-width: 550px;
+    }
+
+    .events-3-cards {
+        margin-left: -5px;
+        margin-right: -5px;
+    }
+
+    .events-3-cards > div {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .events-3 .event-card {
+        height: 270px;
+        margin-bottom: 10px;
+    }
+
+    .events-3 .event-info p,
+    .events-3 .social-icons {
+        opacity: 1;
+        transform: none;
+    }
+
+    .events-3 .carousel-nav {
+        justify-content: center;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 575px) {
+    .events-3 {
+        padding: 50px 0;
+    }
+
+    .events-3 h2 {
+        font-size: 27px;
+    }
+
+    .events-3 .event-card {
+        height: 320px;
+        border-radius: 8px;
+    }
+
+    .events-3-cards {
+        display: block;
+        margin: 0;
+    }
+
+    .events-3-cards > div {
+        width: 100%;
+        padding: 0;
+    }
+
+    .events-3 .event-card {
+        margin-bottom: 15px;
+    }
+
+    .events-3 .event-info {
+        padding: 20px;
+    }
+
+    .events-3 .event-info h4 {
+        font-size: 19px;
+    }
+
+    .events-3 .carousel-nav {
+        justify-content: center;
+    }
+}

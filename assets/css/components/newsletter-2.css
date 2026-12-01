@@ -1,0 +1,122 @@
+.newsletter-2 {
+    padding: 70px 0;
+    background: var(--light, #f8f9fa);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+}
+
+.newsletter-2 .newletter_text h4 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 15px;
+    color: var(--primary, #2e6863);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    position: static;
+}
+
+.newsletter-2 .newletter_text h4 img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.newsletter-2 .newletter_text h2 {
+    margin: 0;
+    color: var(--text, #222);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 48px;
+    max-width: 650px;
+}
+
+.newsletter-2 .newletter_text p {
+    margin: 18px 0 0;
+    color: var(--text, #666);
+    font-size: 16px;
+    line-height: 28px;
+    max-width: 600px;
+}
+
+.newsletter-2 .newletter_button {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+}
+
+.newsletter-2 .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .35s ease;
+}
+
+.newsletter-2 .btn_theme {
+    background: var(--primary, #2e6863);
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+}
+
+.newsletter-2 .btn_theme:hover {
+    background: var(--secondary, #24534f);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, .18);
+}
+
+.newsletter-2 .news_btn {
+    padding: 16px 42px;
+    min-width: 220px;
+}
+
+@media(max-width:991px) {
+
+    .newsletter-2 {
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .newsletter-2 .newletter_text h2 {
+        max-width: 100%;
+        font-size: 30px;
+        line-height: 42px;
+    }
+
+    .newsletter-2 .newletter_text p {
+        max-width: 100%;
+    }
+
+    .newsletter-2 .newletter_button {
+        justify-content: center;
+        margin-top: 35px;
+    }
+
+}
+
+@media(max-width:575px) {
+
+    .newsletter-2 .newletter_text h2 {
+        font-size: 26px;
+        line-height: 36px;
+    }
+
+    .newsletter-2 .news_btn {
+        width: 100%;
+        min-width: unset;
+        padding: 15px 30px;
+    }
+
+}

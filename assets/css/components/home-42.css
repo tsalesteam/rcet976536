@@ -1,0 +1,117 @@
+.home-42 {
+    padding: 80px 0;
+    background-size: cover;
+    background-position: center;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+}
+
+.home-42.section-wrapper {
+    padding: 80px 0;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.home-42 .home-42-title {
+    margin-bottom: 22px;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+}
+
+.home-42 .home-42-description {
+    max-width: 620px;
+    margin-bottom: 36px;
+    color: rgba(255, 255, 255, .82);
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.home-42 .home-42-search-box {
+    position: relative;
+    max-width: 640px;
+}
+
+.home-42 .home-42-search-input {
+    width: 100%;
+    height: 62px;
+    padding: 0 70px 0 24px;
+    border: 1px solid rgba(255, 255, 255, .20);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, .96);
+    color: var(--text, #222);
+    font-size: 15px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .12);
+    transition: .35s ease;
+}
+
+.home-42 .home-42-search-input:focus {
+    outline: none;
+    border-color: var(--primary, #4b6fff);
+    box-shadow: 0 24px 55px rgba(0, 0, 0, .18);
+}
+
+.home-42 .home-42-search-input::placeholder {
+    color: #888;
+}
+
+.home-42 .home-42-search-icon {
+    position: absolute;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    color: var(--primary, #4b6fff);
+    font-size: 20px;
+    transition: .3s ease;
+    cursor: pointer;
+}
+
+.home-42 .home-42-search-box:hover .home-42-search-icon {
+    transform: translateY(-50%) scale(1.08);
+}
+
+@media(max-width:991px) {
+
+    .home-42,
+    .home-42.section-wrapper {
+        padding: 70px 0;
+    }
+
+    .home-42 .home-42-title {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-42,
+    .home-42.section-wrapper {
+        padding: 60px 0;
+    }
+
+    .home-42 .home-42-title {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .home-42 .home-42-description {
+        font-size: 15px;
+        line-height: 28px;
+    }
+
+    .home-42 .home-42-search-input {
+        height: 56px;
+        padding: 0 60px 0 20px;
+        font-size: 14px;
+    }
+
+    .home-42 .home-42-overlay {
+        padding: 24px 20px;
+        pointer-events: none;
+    }
+
+}

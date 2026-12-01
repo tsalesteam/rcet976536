@@ -1,0 +1,45 @@
+
+.home-24.section-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 44px 0;
+    text-align: center;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    background: url('../../assets/images/home-24-bg.jpg') repeat-x center center;
+    background-size: cover;
+}
+
+/* Cloud pattern aligned to bottom and animated */
+.home-24.bg-cloud-pattern {
+    position: absolute;
+    bottom: 0;
+    /* align to bottom */
+    left: 0;
+    width: 150vw;
+    /* wider than viewport to hide edges */
+    height: 100px;
+    /* adjust based on cloud image height */
+    background: url('../../assets/images/cloud-white.png') repeat-x;
+    background-size: auto 100%;
+    animation: home-24-move-left 10s linear infinite;
+    z-index: 1;
+    opacity: 1;
+    pointer-events: none;
+}
+
+.home-24 .breadcrumb>li, .home-24 .breadcrumb>li+li::before, .home-24 .content-wrapper h1 {
+    color: #fff !important;
+}
+
+@keyframes home-24-move-left {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-25vw);
+    }
+
+   
+}

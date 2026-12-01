@@ -1,0 +1,342 @@
+.about-18 {
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    color: var(--text, #333);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-18 * {
+    box-sizing: border-box;
+}
+
+.about-18 .container-fluid {
+    width: 100%;
+    padding: 0 30px;
+}
+
+.about-18 .about-18-flex-wrapper {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1400px;
+    min-height: 560px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid var(--border, #e8edf3);
+    border-radius: 26px;
+    background: var(--light, #fff);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .07);
+}
+
+.about-18 .about-18-img-col,
+.about-18 .about-18-text-col {
+    width: 50%;
+}
+
+.about-18 .about-18-img-col {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.about-18 .about-18-image-wrap {
+    position: relative;
+    width: 100%;
+    height: 560px;
+    overflow: hidden;
+}
+
+.about-18 .about-18-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .6s ease;
+}
+
+.about-18 .about-18-img-col:hover .about-18-image {
+    transform: scale(1.04);
+}
+
+.about-18 .about-18-curtain {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, .55),
+        rgba(0, 0, 0, .15)
+    );
+    pointer-events: none;
+}
+
+.about-18 .about-18-image-badge {
+    position: absolute;
+    left: 28px;
+    bottom: 28px;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 16px;
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 50px;
+    background: rgba(0, 0, 0, .5);
+    color: var(--light, #fff);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    backdrop-filter: blur(10px);
+}
+
+.about-18 .about-18-image-badge i {
+    color: var(--accent, #f3b4ac);
+    font-size: 18px;
+}
+
+.about-18 .about-18-text-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 65px;
+}
+
+.about-18 .about-18-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-bottom: 14px;
+    color: var(--accent, #f3b4ac);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.about-18 .about-18-title i {
+    font-size: 17px;
+}
+
+.about-18 .about-18-subtitle {
+    max-width: 520px;
+    margin: 0;
+    color: var(--text, #333);
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -.8px;
+}
+
+.about-18 .about-18-divider {
+    width: 65px;
+    height: 3px;
+    margin: 24px 0 27px;
+    border-radius: 10px;
+    background: var(--accent, #f3b4ac);
+}
+
+.about-18 .about-18-description {
+    max-width: 560px;
+    margin: 0 0 20px;
+    color: rgba(51, 51, 51, .68);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-18 .about-18-description:last-of-type {
+    margin-bottom: 30px;
+}
+
+.about-18 .about-18-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 23px;
+    border: 1px solid var(--accent, #f3b4ac);
+    border-radius: 50px;
+    background: transparent;
+    color: var(--accent, #f3b4ac);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .8px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background .3s ease, color .3s ease, transform .3s ease;
+}
+
+.about-18 .about-18-btn i {
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.about-18 .about-18-btn:hover {
+    background: var(--accent, #f3b4ac);
+    color: var(--light, #fff);
+    transform: translateY(-3px);
+}
+
+.about-18 .about-18-btn:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 1199px) {
+    .about-18 {
+        padding: 70px 0;
+    }
+
+    .about-18 .about-18-container {
+        padding: 0 25px;
+    }
+
+    .about-18 .about-18-image-wrap {
+        height: 520px;
+    }
+
+    .about-18 .about-18-flex-wrapper {
+        min-height: 520px;
+    }
+
+    .about-18 .about-18-text-col {
+        padding: 50px 45px;
+    }
+
+    .about-18 .about-18-subtitle {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-18 {
+        padding: 65px 0;
+    }
+
+    .about-18 .container-fluid {
+        padding: 0 20px;
+    }
+
+    .about-18 .about-18-flex-wrapper {
+        min-height: 480px;
+    }
+
+    .about-18 .about-18-image-wrap {
+        height: 480px;
+    }
+
+    .about-18 .about-18-text-col {
+        padding: 40px 32px;
+    }
+
+    .about-18 .about-18-subtitle {
+        font-size: 34px;
+    }
+
+    .about-18 .about-18-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-18 {
+        padding: 55px 0;
+    }
+
+    .about-18 .container-fluid {
+        padding: 0 15px;
+    }
+
+    .about-18 .about-18-flex-wrapper {
+        display: block;
+        min-height: auto;
+        border-radius: 20px;
+    }
+
+    .about-18 .about-18-img-col,
+    .about-18 .about-18-text-col {
+        width: 100%;
+    }
+
+    .about-18 .about-18-image-wrap {
+        height: 350px;
+    }
+
+    .about-18 .about-18-text-col {
+        padding: 38px 28px 42px;
+    }
+
+    .about-18 .about-18-subtitle {
+        font-size: 32px;
+    }
+
+    .about-18 .about-18-description {
+        max-width: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-18 {
+        padding: 45px 0;
+    }
+
+    .about-18 .container-fluid {
+        padding: 0 12px;
+    }
+
+    .about-18 .about-18-flex-wrapper {
+        border-radius: 16px;
+    }
+
+    .about-18 .about-18-image-wrap {
+        height: 280px;
+    }
+
+    .about-18 .about-18-image-badge {
+        left: 15px;
+        bottom: 15px;
+        padding: 9px 13px;
+        font-size: 9px;
+    }
+
+    .about-18 .about-18-image-badge i {
+        font-size: 16px;
+    }
+
+    .about-18 .about-18-text-col {
+        padding: 30px 20px 34px;
+    }
+
+    .about-18 .about-18-title {
+        margin-bottom: 11px;
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    .about-18 .about-18-subtitle {
+        font-size: 28px;
+    }
+
+    .about-18 .about-18-divider {
+        width: 50px;
+        height: 3px;
+        margin: 18px 0 21px;
+    }
+
+    .about-18 .about-18-description {
+        font-size: 12px;
+        line-height: 1.75;
+    }
+
+    .about-18 .about-18-btn {
+        width: 100%;
+    }
+}

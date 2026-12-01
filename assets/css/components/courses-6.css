@@ -1,0 +1,238 @@
+.courses-6 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.courses-6 * {
+    box-sizing: border-box;
+}
+
+.courses-6 .courses-6-title {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.courses-6 .courses-6-title > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 10px;
+    color: var(--accent, #10c9c3);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.courses-6 .courses-6-title > span i {
+    font-size: 16px;
+}
+
+.courses-6 .courses-6-title h2 {
+    margin: 0 0 12px;
+    color: var(--text, #444);
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.courses-6 .courses-6-title p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.courses-6 .courses-6-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -8px;
+}
+
+.courses-6 .courses-6-column {
+    display: flex;
+    padding: 0 8px;
+}
+
+.courses-6 .courses-6-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border, #e8eeee);
+    border-radius: 20px;
+    background: var(--bg, #fff);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+    transition: .3s ease;
+}
+
+.courses-6 .courses-6-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .1);
+}
+
+.courses-6 .courses-6-image {
+    position: relative;
+    height: 205px;
+    overflow: hidden;
+}
+
+.courses-6 .courses-6-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.courses-6 .courses-6-card:hover .courses-6-image img {
+    transform: scale(1.05);
+}
+
+.courses-6 .courses-6-image > span {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: var(--primary, #10c9c3);
+    color: #fff;
+    font-size: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+
+.courses-6 .courses-6-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 22px;
+}
+
+.courses-6 .courses-6-content h4 {
+    margin: 0 0 10px;
+    color: var(--text, #222);
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.courses-6 .courses-6-content p {
+    flex: 1;
+    margin: 0 0 18px;
+    color: #707070;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.courses-6 .courses-6-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--primary, #10c9c3);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.courses-6 .courses-6-link i {
+    font-size: 15px;
+    transition: transform .25s ease;
+}
+
+.courses-6 .courses-6-link:hover {
+    color: var(--secondary, #0ab1ad);
+}
+
+.courses-6 .courses-6-link:hover i {
+    transform: translateX(4px);
+}
+
+.courses-6 .courses-6-btn {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.courses-6 .courses-6-btn .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    height: 46px;
+    padding: 0 22px;
+    border-radius: 10px;
+    background: var(--primary, #10c9c3);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.courses-6 .courses-6-btn .btn i {
+    font-size: 16px;
+}
+
+.courses-6 .courses-6-btn .btn:hover {
+    background: var(--secondary, #0ab1ad);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .12);
+}
+
+@media (max-width: 991px) {
+    .courses-6 {
+        padding: 70px 0;
+    }
+
+    .courses-6 .courses-6-title h2 {
+        font-size: 34px;
+    }
+
+    .courses-6 .courses-6-image {
+        height: 190px;
+    }
+
+    .courses-6 .courses-6-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .courses-6 {
+        padding: 60px 0;
+    }
+
+    .courses-6 .courses-6-title {
+        margin-bottom: 35px;
+    }
+
+    .courses-6 .courses-6-title h2 {
+        font-size: 30px;
+    }
+
+    .courses-6 .courses-6-column {
+        width: 100%;
+    }
+
+    .courses-6 .courses-6-image {
+        height: 220px;
+    }
+
+    .courses-6 .courses-6-card {
+        margin-bottom: 16px;
+    }
+
+    .courses-6 .courses-6-btn {
+        margin-top: 20px;
+    }
+
+    .courses-6 .courses-6-btn .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

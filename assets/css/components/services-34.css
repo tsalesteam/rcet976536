@@ -1,0 +1,88 @@
+.services-34 {
+    padding: 80px 0;
+    background: var(--light, #fff);
+}
+
+.services-34 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.services-34 .service-box {
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    border-radius: 16px;
+    background: var(--bg, #f7f7f7);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.services-34 .service-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .12);
+}
+
+.services-34 .service-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, .75), rgba(0, 0, 0, .15), rgba(0, 0, 0, 0));
+    z-index: 1;
+}
+
+.services-34 .service-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform .45s ease;
+}
+
+.services-34 .service-box:hover img {
+    transform: scale(1.05);
+}
+
+.services-34 .service-content {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    z-index: 2;
+}
+
+.services-34 .service-title {
+    margin: 0;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.services-34 .service-sub {
+    margin-top: 6px;
+    color: rgba(255, 255, 255, .92);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media(max-width:991px) {
+
+    .services-34 {
+        padding: 70px 0;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .services-34 {
+        padding: 60px 0;
+    }
+
+    .services-34 .service-content {
+        left: 15px;
+        bottom: 15px;
+    }
+
+    .services-34 .service-title {
+        font-size: 18px;
+    }
+
+}

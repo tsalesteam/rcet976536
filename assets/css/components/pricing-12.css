@@ -1,0 +1,233 @@
+
+.pricing-12 {
+    padding: 80px 0;
+    background: var(--light, #f8f8f8);
+}
+
+.pricing-12 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.pricing-12 .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.pricing-12-wrapper {
+    padding: 70px 50px;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .06);
+}
+
+.pricing-12-header {
+    max-width: 750px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.pricing-12-tag {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 18px;
+    background: var(--light, #eaf8ef);
+    border-radius: 30px;
+    color: var(--primary, #4a9d63);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pricing-12-title {
+    margin: 0 0 15px;
+    color: var(--text, #111);
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.pricing-12-description {
+    margin: 0;
+    color: #666;
+    line-height: 1.8;
+}
+
+.pricing-12-plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.pricing-12-card {
+    position: relative;
+    padding: 35px 30px;
+    background: #fff;
+    border: 1px solid var(--border, #ececec);
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.pricing-12-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .10);
+}
+
+.pricing-12-featured {
+    border: 2px solid var(--primary, #b99342);
+    transform: scale(1.03);
+}
+
+.pricing-12-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    padding: 8px 20px;
+    background: var(--primary, #b99342);
+    border-radius: 30px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transform: translateX(-50%);
+}
+
+.pricing-12-plan-type {
+    display: block;
+    margin-bottom: 15px;
+    color: #777;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pricing-12-card h3 {
+    margin: 0 0 10px;
+    color: var(--text, #111);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.pricing-12-subtitle {
+    margin-bottom: 25px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.pricing-12-price {
+    margin-bottom: 25px;
+}
+
+.pricing-12-price span {
+    color: var(--text, #111);
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.pricing-12-price small {
+    color: #888;
+    font-size: 15px;
+}
+
+.pricing-12-btn {
+    display: block;
+    margin-bottom: 30px;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid var(--border, #dcdcdc);
+    border-radius: 30px;
+    color: var(--text, #111);
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.pricing-12-btn:hover {
+    background: var(--primary, #b99342);
+    border-color: var(--primary, #b99342);
+    color: #fff;
+    text-decoration: none;
+}
+
+.pricing-12-btn-featured {
+    background: var(--primary, #b99342);
+    border-color: var(--primary, #b99342);
+    color: #fff;
+}
+
+.pricing-12-btn-featured:hover {
+    background: var(--secondary, #9f7d35);
+    border-color: var(--secondary, #9f7d35);
+}
+
+.pricing-12-card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pricing-12-card ul li {
+    position: relative;
+    margin-bottom: 12px;
+    padding-left: 24px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.pricing-12-card ul li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary, #b99342);
+    font-weight: 700;
+}
+
+@media(max-width:991px) {
+
+    .pricing-12 {
+        padding: 70px 0;
+    }
+
+    .pricing-12-plans {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-12-featured {
+        transform: none;
+    }
+
+    .pricing-12-title {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .pricing-12 {
+        padding: 60px 0;
+    }
+
+    .pricing-12-wrapper {
+        padding: 40px 25px;
+    }
+
+    .pricing-12-title {
+        font-size: 30px;
+    }
+
+    .pricing-12-card h3 {
+        font-size: 28px;
+    }
+
+    .pricing-12-price span {
+        font-size: 38px;
+    }
+
+}

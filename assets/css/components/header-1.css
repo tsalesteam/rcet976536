@@ -1,0 +1,692 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap");
+
+.header-1 {
+    font-family: "DM Sans", sans-serif !important;
+    --medical-primary: #123b5d;
+    --medical-accent: #249bd1;
+    --medical-text: #18344b;
+}
+
+.header-1#page-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+    background: #ffffff;
+    box-shadow: 0 4px 25px rgba(18, 59, 93, 0.08);
+}
+
+.header-1 .header-holder {
+    width: 100%;
+    background: #ffffff;
+}
+
+.header-1 .header-row {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.header-1 .logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    height: 88px;
+}
+
+.header-1 .logo a {
+    display: flex;
+    align-items: center;
+}
+
+.header-1 .logo img {
+    display: block;
+    width: 155px;
+    max-width: 100%;
+    height: 62px;
+    object-fit: contain;
+}
+
+.header-1 #nav {
+    position: relative;
+    flex: 1;
+    min-height: auto;
+    margin: 0;
+    border: 0;
+    background: transparent;
+}
+
+.header-1 #nav .navbar-header {
+    display: none;
+}
+
+.header-1 #nav .navbar-collapse {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.header-1 .main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    float: none !important;
+    gap: 3px;
+    margin: 0;
+}
+
+.header-1 .main-navigation > li {
+    position: relative;
+    float: none;
+    margin: 0;
+}
+
+.header-1 .main-navigation > li > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 13px !important;
+    border-radius: 7px;
+    color: #40566a;
+    background: transparent;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-transform: capitalize;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.header-1 .main-navigation > li > a:hover,
+.header-1 .main-navigation > li.active > a {
+    color: var(--medical-accent) !important;
+    background: #edf7fc !important;
+}
+
+.header-1 .main-navigation > li.active > a:after {
+    display: none;
+}
+
+.header-1 .main-navigation .caret {
+    margin-left: 7px;
+    border-top-color: currentColor;
+}
+
+.header-1 .dropdown-menu {
+    min-width: 220px;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid #e9f0f4;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 15px 35px rgba(18, 59, 93, 0.13);
+}
+
+.header-1 .dropdown-menu > li {
+    margin: 0;
+    padding: 0;
+}
+
+.header-1 .dropdown-menu > li > a {
+    display: block;
+    padding: 11px 13px;
+    border-radius: 6px;
+    color: #40566a;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.45;
+    transition: all 0.25s ease;
+}
+
+.header-1 .dropdown-menu > li > a:hover {
+    color: #ffffff;
+    background: var(--medical-accent);
+}
+
+.header-1 .header-appointment-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-left: 18px;
+    padding: 13px 19px;
+    border-radius: 7px;
+    color: #ffffff;
+    background: var(--medical-accent);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.header-1 .header-appointment-btn:hover {
+    color: #ffffff;
+    background: var(--medical-primary);
+    transform: translateY(-2px);
+}
+
+.header-1 .header-appointment-btn i {
+    font-size: 17px;
+}
+
+.header-1 .navbar-toggle {
+    margin: 0;
+    padding: 9px;
+    border: 1px solid #dce8ef;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+.header-1 .navbar-toggle .icon-bar {
+    width: 22px;
+    height: 2px;
+    background: var(--medical-primary) !important;
+}
+
+.header-1 .hero-section {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    padding: 65px 0;
+    overflow: hidden;
+    background-position: center center !important;
+    background-size: cover !important;
+}
+
+.header-1 .hero-section:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.97) 0%,
+        rgba(255, 255, 255, 0.93) 38%,
+        rgba(255, 255, 255, 0.65) 58%,
+        rgba(255, 255, 255, 0.05) 100%
+    );
+}
+
+.header-1 .hero-section .container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.header-1 .hero-row {
+    display: flex;
+    align-items: center;
+    min-height: 450px;
+}
+
+.header-1 .hero-content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.header-1 .hero-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--medical-accent);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+
+.header-1 .hero-subtitle:before {
+    content: "";
+    width: 27px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--medical-accent);
+}
+
+.header-1 .hero-section h1 {
+    margin: 20px 0;
+    color: var(--medical-primary);
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.header-1 .hero-section p {
+    max-width: 530px;
+    margin: 0 0 28px;
+    color: #617587;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.header-1 .hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header-1 .hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 23px;
+    border-radius: 7px;
+    color: #ffffff;
+    background: var(--medical-accent);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(36, 155, 209, 0.20);
+    transition: all 0.3s ease;
+}
+
+.header-1 .hero-btn:hover {
+    color: #ffffff;
+    background: var(--medical-primary);
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+.header-1 .hero-btn i {
+    font-size: 18px;
+}
+
+.header-1 .hero-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 18px;
+    border: 1px solid #cddfe9;
+    border-radius: 7px;
+    color: var(--medical-primary);
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.header-1 .hero-secondary-btn:hover {
+    color: #ffffff;
+    background: var(--medical-primary);
+    border-color: var(--medical-primary);
+    text-decoration: none;
+}
+
+.header-1 .hero-trust {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.header-1 .hero-trust span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #536c7e;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.header-1 .hero-trust i {
+    color: var(--medical-accent);
+    font-size: 17px;
+}
+
+.header-1 .header-breadcrumb-section {
+    position: relative;
+    padding: 75px 0;
+    background-position: center center !important;
+    background-size: cover !important;
+}
+
+.header-1 .header-breadcrumb-section:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(18, 59, 93, 0.78);
+}
+
+.header-1 .header-breadcrumb-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.header-1 .header-breadcrumb-section-title {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.header-1 .header-breadcrumb-section-breadcrumb {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.header-1 .header-breadcrumb-section-breadcrumb a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.header-1 .header-breadcrumb-section-breadcrumb a:hover {
+    color: #75d1f4;
+}
+
+.header-1 .header-breadcrumb-section-breadcrumb i {
+    margin: 0 7px;
+    color: #75d1f4;
+    vertical-align: middle;
+    font-size: 17px;
+}
+
+@media (min-width: 769px) {
+    .header-1 #nav .navbar-header {
+        display: none !important;
+    }
+
+    .header-1 #nav .navbar-collapse {
+        display: flex !important;
+        height: auto !important;
+        overflow: visible !important;
+        visibility: visible !important;
+    }
+
+    .header-1 .main-navigation {
+        display: flex !important;
+    }
+
+    .header-1 .header-appointment-btn {
+        display: inline-flex !important;
+    }
+
+    .header-1 .main-navigation > .dropdown:hover > .dropdown-menu {
+        display: block;
+        animation: medicalDropdown 0.2s ease;
+    }
+}
+
+@keyframes medicalDropdown {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1100px) and (min-width: 769px) {
+    .header-1 .header-row {
+        gap: 12px;
+    }
+
+    .header-1 .logo img {
+        width: 125px;
+    }
+
+    .header-1 .main-navigation {
+        gap: 0;
+    }
+
+    .header-1 .main-navigation > li > a {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        font-size: 12px;
+    }
+
+    .header-1 .header-appointment-btn {
+        margin-left: 7px;
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+
+    .header-1 .hero-section h1 {
+        font-size: 44px;
+    }
+
+    .header-1 .hero-section p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-1 .header-row {
+        position: relative;
+        min-height: 72px;
+        gap: 10px;
+    }
+
+    .header-1 .logo {
+        height: 72px;
+    }
+
+    .header-1 .logo img {
+        width: 140px;
+        height: 55px;
+    }
+
+    .header-1 #nav {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .header-1 #nav .navbar-header {
+        display: block !important;
+        float: none !important;
+    }
+
+    .header-1 .navbar-toggle {
+        display: block !important;
+        float: none !important;
+        margin: 0;
+    }
+
+    .header-1 #nav .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: auto !important;
+        margin: 0;
+        padding: 12px 15px 18px;
+        background: #ffffff;
+        border: 0;
+        border-top: 1px solid #eaf0f4;
+        box-shadow: 0 15px 25px rgba(18, 59, 93, 0.12);
+        overflow-y: auto !important;
+        z-index: 9999;
+    }
+
+    .header-1 #nav .navbar-collapse.collapse {
+        display: none !important;
+    }
+
+    .header-1 #nav .navbar-collapse.collapse.in {
+        display: block !important;
+    }
+
+    .header-1 .main-navigation {
+        display: block !important;
+        float: none !important;
+        width: 100%;
+        margin: 0;
+    }
+
+    .header-1 .main-navigation > li {
+        display: block;
+        float: none !important;
+        width: 100%;
+        margin: 0;
+        border-bottom: 1px solid #edf1f4;
+    }
+
+    .header-1 .main-navigation > li:last-child {
+        border-bottom: 0;
+    }
+
+    .header-1 .main-navigation > li > a {
+        display: flex;
+        width: 100%;
+        min-height: 46px;
+        justify-content: flex-start;
+        padding: 13px 12px !important;
+        font-size: 14px;
+    }
+
+    .header-1 .dropdown-menu {
+        position: static;
+        float: none;
+        width: 100%;
+        min-width: 100%;
+        margin: 0 0 10px;
+        padding: 5px;
+        border: 0;
+        background: #f4f9fc;
+        box-shadow: none;
+    }
+
+    .header-1 .dropdown-menu > li > a {
+        padding: 12px 13px;
+        font-size: 14px;
+    }
+
+    .header-1 .header-appointment-btn {
+        display: flex !important;
+        width: 100%;
+        margin: 14px 0 0;
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .header-1 .hero-section {
+        min-height: 510px;
+        padding: 55px 0;
+    }
+
+    .header-1 .hero-row {
+        min-height: 400px;
+    }
+
+    .header-1 .hero-section:before {
+        background: rgba(255, 255, 255, 0.88);
+    }
+
+    .header-1 .hero-section h1 {
+        font-size: 38px;
+        line-height: 1.18;
+        letter-spacing: -1px;
+    }
+
+    .header-1 .hero-section p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .header-1 .hero-subtitle {
+        font-size: 12px;
+    }
+
+    .header-1 .header-breadcrumb-section {
+        padding: 55px 0;
+    }
+
+    .header-1 .header-breadcrumb-section-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-1 .logo img {
+        width: 125px;
+        height: 48px;
+    }
+
+    .header-1 .hero-section {
+        min-height: 480px;
+        padding: 45px 0;
+    }
+
+    .header-1 .hero-section h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+    }
+
+    .header-1 .hero-section p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .header-1 .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .header-1 .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .header-1 .hero-btn,
+    .header-1 .hero-secondary-btn {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .header-1 .hero-trust {
+        gap: 12px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-1 .hero-trust span {
+        font-size: 12px;
+    }
+
+    .header-1 .header-breadcrumb-section {
+        padding: 45px 0;
+    }
+
+    .header-1 .header-breadcrumb-section-title {
+        font-size: 27px;
+    }
+
+    .header-1 .header-breadcrumb-section-breadcrumb {
+        font-size: 12px;
+    }
+}
+.header-1 .hero-content h1{
+    font-size:60px;
+}

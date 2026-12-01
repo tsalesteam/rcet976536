@@ -1,0 +1,312 @@
+.contact-23 {
+    padding: 85px 20px;
+    background: var(--bg, #fdfaf6);
+    color: var(--text, #1b1b1b);
+}
+
+.contact-23 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.contact-23-row {
+    display: flex;
+    align-items: center;
+}
+
+.contact-23-left,
+.contact-23-right {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.contact-23-left {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.contact-23 .contact-subtitle {
+    margin-bottom: 12px;
+    color: var(--primary, #c79655);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contact-23 .contact-title {
+    margin: 0 0 15px;
+    color: var(--text, #1b1b1b);
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.contact-23-intro {
+    max-width: 500px;
+    margin: 0 0 35px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact-23 .contact-info {
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.contact-23 .contact-info p {
+    min-height: 28px;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: flex-start;
+    color: #444;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.contact-23 .contact-info i {
+    width: 30px;
+    flex: 0 0 30px;
+    margin-right: 10px;
+    padding-top: 2px;
+    color: var(--primary, #c79655);
+    font-size: 18px;
+}
+
+.contact-23 .social-icons {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.contact-23 .social-icons a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: transparent;
+    color: #333;
+    font-size: 17px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.contact-23 .social-icons a:hover {
+    border-color: var(--primary, #c79655);
+    background: var(--primary, #c79655);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.contact-23-form-box {
+    padding: 40px;
+    border: 1px solid #e8e2db;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .07);
+}
+
+.contact-23-form-box .contact-title {
+    margin-bottom: 8px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.contact-23-form-intro {
+    margin: 0 0 25px;
+    color: #888;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.contact-23 form .row {
+    margin-left: -7px;
+    margin-right: -7px;
+}
+
+.contact-23 form .row > div {
+    padding-left: 7px;
+    padding-right: 7px;
+}
+
+.contact-23 .form-control {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 14px;
+    padding: 12px 15px;
+    border: 1px solid #ddd5cd;
+    border-radius: 5px;
+    outline: none;
+    background: #faf9f7;
+    color: #222;
+    font-size: 13px;
+    box-shadow: none;
+    transition: all .3s ease;
+}
+
+.contact-23 .contact-23-message {
+    height: 125px;
+    resize: vertical;
+}
+
+.contact-23 .form-control::placeholder {
+    color: #999;
+}
+
+.contact-23 .form-control:focus {
+    border-color: var(--primary, #c79655);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(199, 150, 85, .09);
+}
+
+.contact-23 .btn-contact {
+    min-height: 46px;
+    padding: 11px 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid var(--primary, #c79655);
+    border-radius: 5px;
+    background: var(--primary, #c79655);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+
+.contact-23 .btn-contact i {
+    font-size: 16px;
+}
+
+.contact-23 .btn-contact:hover {
+    border-color: var(--secondary, #b57f45);
+    background: var(--secondary, #b57f45);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .10);
+}
+
+.contact-23 .form-message {
+    margin: 12px 0 0;
+    font-size: 12px;
+}
+
+@media (max-width: 991px) {
+    .contact-23 {
+        padding: 70px 20px;
+    }
+
+    .contact-23-left,
+    .contact-23-right {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .contact-23 .contact-title {
+        font-size: 34px;
+    }
+
+    .contact-23-form-box {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-23 {
+        padding: 60px 15px;
+    }
+
+    .contact-23-row {
+        display: block;
+    }
+
+    .contact-23-left,
+    .contact-23-right {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .contact-23-left {
+        padding-bottom: 35px;
+        text-align: center;
+    }
+
+    .contact-23 .contact-title {
+        font-size: 30px;
+    }
+
+    .contact-23-intro {
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 28px;
+    }
+
+    .contact-23 .contact-info {
+        text-align: left;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-23 .social-icons {
+        justify-content: center;
+    }
+
+    .contact-23-form-box {
+        padding: 28px 22px;
+    }
+
+    .contact-23-form-box .contact-title,
+    .contact-23-form-intro {
+        text-align: left;
+    }
+}
+
+@media (max-width: 575px) {
+    .contact-23 {
+        padding: 50px 10px;
+    }
+
+    .contact-23-left,
+    .contact-23-right {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .contact-23 .contact-title {
+        font-size: 27px;
+    }
+
+    .contact-23-form-box {
+        padding: 25px 18px;
+    }
+
+    .contact-23 form .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .contact-23 form .row > div {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .contact-23 .form-control {
+        height: 46px;
+    }
+
+    .contact-23 .contact-23-message {
+        height: 115px;
+    }
+
+    .contact-23 .btn-contact {
+        width: 100%;
+    }
+}

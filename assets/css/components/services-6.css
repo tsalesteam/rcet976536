@@ -1,0 +1,138 @@
+.services-6 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.services-6 .section-wrapper {
+    padding: 0 !important;
+}
+
+.services-6 .section-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 8px 18px;
+    background: var(--light, #f6f7fb);
+    color: var(--primary, #c2a878);
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.services-6 .main-title {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    color: var(--text, #222);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 54px;
+}
+
+.services-6 .service-box {
+    margin-bottom: 30px;
+    padding: 18px;
+    border-radius: 24px;
+    transition: .35s ease;
+}
+
+.services-6 .service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .10);
+}
+
+.services-6 .service-image {
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+.services-6 .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+    transition: .45s ease;
+}
+
+.services-6 .service-box:hover .service-image img {
+    transform: scale(1.06);
+}
+
+.services-6 .service-title {
+    margin-top: 24px;
+    color: var(--text, #222);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.services-6 .service-desc {
+    margin: 14px 0 20px;
+    color: #666;
+    font-size: 15px;
+    line-height: 28px;
+}
+
+.services-6 .learn-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary, #c2a878);
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: .35s ease;
+}
+
+.services-6 .learn-more::after {
+    content: "→";
+    transition: .35s ease;
+}
+
+.services-6 .learn-more:hover {
+    color: var(--secondary, #9f8659);
+    gap: 14px;
+}
+
+@media(max-width:991px) {
+
+    .services-6 {
+        padding: 70px 0;
+    }
+
+    .services-6 .main-title {
+        font-size: 36px;
+        line-height: 46px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .services-6 {
+        padding: 60px 0;
+    }
+
+    .services-6 .main-title {
+        margin-bottom: 40px;
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .services-6 .service-title {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .services-6 .service-desc {
+        font-size: 15px;
+        line-height: 26px;
+    }
+
+}

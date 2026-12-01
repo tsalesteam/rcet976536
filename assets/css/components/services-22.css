@@ -1,0 +1,274 @@
+.services-22 {
+    padding: 85px 0;
+    background: var(--bg, #fff);
+}
+
+.services-22 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.services-22-container {
+    max-width: 1200px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.services-22-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.services-22-row > div {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.services-22 .box {
+    position: relative;
+    height: 270px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    padding: 32px 28px;
+    border-radius: 10px;
+    color: #fff;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.services-22 .box:after {
+    content: "";
+    position: absolute;
+    right: -50px;
+    bottom: -70px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .08);
+    transition: transform .4s ease;
+}
+
+.services-22 .box-content {
+    position: relative;
+    z-index: 2;
+    max-width: 65%;
+}
+
+.services-22 .box h3 {
+    margin: 0;
+    color: inherit;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.services-22 .box p {
+    margin: 7px 0 0;
+    color: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: .8;
+}
+
+.services-22 .box img {
+    position: absolute;
+    z-index: 1;
+    right: 15px;
+    bottom: 12px;
+    width: auto;
+    max-width: 150px;
+    max-height: 155px;
+    object-fit: contain;
+    transition: transform .45s ease;
+}
+
+.services-22 .box .btn {
+    min-height: 38px;
+    margin-top: 22px;
+    padding: 9px 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, .95);
+    color: #222;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .8px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+
+.services-22 .box .btn i {
+    font-size: 14px;
+    transition: transform .3s ease;
+}
+
+.services-22 .box .btn:hover {
+    background: #222;
+    border-color: #222;
+    color: #fff;
+}
+
+.services-22 .box .btn:hover i {
+    transform: translateX(3px);
+}
+
+.services-22 .box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .15);
+}
+
+.services-22 .box:hover img {
+    transform: scale(1.08) rotate(3deg);
+}
+
+.services-22 .box:hover:after {
+    transform: scale(1.15);
+}
+
+.services-22 .bg-black {
+    background: #171717;
+}
+
+.services-22 .bg-yellow {
+    background: #f5b400;
+}
+
+.services-22 .bg-red {
+    background: #df3f4d;
+}
+
+.services-22 .bg-light {
+    background: #e5e5e2;
+    color: #222;
+}
+
+.services-22 .bg-light:after {
+    background: rgba(0, 0, 0, .05);
+}
+
+.services-22 .bg-light .btn {
+    background: #222;
+    border-color: #222;
+    color: #fff;
+}
+
+.services-22 .bg-light .btn:hover {
+    background: #fff;
+    border-color: #fff;
+    color: #222;
+}
+
+.services-22 .bg-green {
+    background: #16b98b;
+}
+
+.services-22 .bg-blue {
+    background: #1888ad;
+}
+
+@media (max-width: 991px) {
+    .services-22 {
+        padding: 70px 0;
+    }
+
+    .services-22 .box {
+        height: 250px;
+        padding: 27px 24px;
+    }
+
+    .services-22 .box h3 {
+        font-size: 25px;
+    }
+
+    .services-22 .box img {
+        max-width: 125px;
+        max-height: 135px;
+    }
+}
+
+@media (max-width: 767px) {
+    .services-22 {
+        padding: 60px 0;
+    }
+
+    .services-22-row {
+        margin-left: -7px;
+        margin-right: -7px;
+    }
+
+    .services-22-row > div {
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+    .services-22 .box {
+        height: 230px;
+        margin-bottom: 14px;
+        padding: 24px 20px;
+        border-radius: 8px;
+    }
+
+    .services-22 .box h3 {
+        font-size: 23px;
+    }
+
+    .services-22 .box p {
+        font-size: 12px;
+    }
+
+    .services-22 .box img {
+        max-width: 105px;
+        max-height: 115px;
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .services-22 .box .btn {
+        margin-top: 18px;
+        padding: 8px 13px;
+    }
+}
+
+@media (max-width: 575px) {
+    .services-22 {
+        padding: 50px 0;
+    }
+
+    .services-22-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .services-22-row {
+        display: block;
+        margin: 0;
+    }
+
+    .services-22-row > div {
+        width: 100%;
+        padding: 0;
+    }
+
+    .services-22 .box {
+        height: 220px;
+        margin-bottom: 15px;
+    }
+
+    .services-22 .box-content {
+        max-width: 60%;
+    }
+
+    .services-22 .box h3 {
+        font-size: 25px;
+    }
+
+    .services-22 .box img {
+        max-width: 135px;
+        max-height: 140px;
+    }
+}

@@ -1,0 +1,145 @@
+/* home-65 */
+
+.home-65 {
+    padding: 80px 20px;
+    overflow: hidden;
+    background: var(--text, #000);
+    color: #fff;
+}
+
+.home-65 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.home-65-subtitle {
+    display: inline-block;
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    color: #aaa;
+    font-size: 23px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--primary, #ffc107);
+}
+
+.home-65-title {
+    margin: 0;
+    color: #eaeaea;
+    font-size: 90px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.home-65-title span {
+    color: var(--primary, #ffc107);
+}
+
+.home-65-logos-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    height: 350px;
+    overflow: hidden;
+}
+
+.home-65-logos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-65-logos img {
+    width: 120px;
+    height: auto;
+    padding: 12px;
+    cursor: pointer;
+    opacity: .8;
+    border-radius: 14px;
+    background: transparent;
+    filter: grayscale(100%);
+    transition: all .35s ease;
+}
+
+.home-65-logos img:hover {
+    opacity: 1;
+    background: var(--primary, #ffc107);
+    filter: grayscale(0%);
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+}
+
+.home-65-logos-wrapper:before,
+.home-65-logos-wrapper:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 80px;
+    z-index: 2;
+}
+
+.home-65-logos-wrapper:before {
+    top: 0;
+    background: linear-gradient(to bottom, var(--text, #000), rgba(0, 0, 0, 0));
+}
+
+.home-65-logos-wrapper:after {
+    bottom: 0;
+    background: linear-gradient(to top, var(--text, #000), rgba(0, 0, 0, 0));
+}
+
+@media(max-width:991px) {
+
+    .home-65 {
+        padding: 70px 20px;
+    }
+
+    .home-65-title {
+        font-size: 60px;
+    }
+
+    .home-65-subtitle {
+        font-size: 20px;
+    }
+
+    .home-65-logos-wrapper {
+        height: 300px;
+    }
+
+    .home-65-logos img {
+        width: 100px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-65 {
+        padding: 60px 15px;
+        text-align: center;
+    }
+
+    .home-65-title {
+        font-size: 30px;
+    }
+
+    .home-65-subtitle {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .home-65-logos-wrapper {
+        height: 240px;
+    }
+
+    .home-65-logos {
+        gap: 30px;
+    }
+
+    .home-65-logos img {
+        width: 70px;
+        padding: 8px;
+    }
+
+}

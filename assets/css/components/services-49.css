@@ -1,0 +1,214 @@
+.services-49 {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.services-49 * {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.services-49-wrapper {
+    position: relative;
+    overflow: hidden;
+    padding: 80px 50px 45px;
+    background: linear-gradient(135deg, var(--light, #f5fbf9), var(--bg, #edf8f5));
+    border-radius: 35px;
+    box-shadow: 0 25px 70px rgba(24, 166, 137, .10);
+}
+
+.services-49-wrapper:before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    left: -140px;
+    width: 420px;
+    height: 420px;
+    background: rgba(24, 166, 137, .08);
+    border-radius: 50%;
+}
+
+.services-49-wrapper:after {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -180px;
+    width: 500px;
+    height: 260px;
+    background: rgba(24, 166, 137, .06);
+    border-radius: 50%;
+    transform: rotate(-15deg);
+}
+
+.services-49-heading {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    margin: auto;
+    text-align: center;
+}
+
+.services-49-tag {
+    display: inline-block;
+    margin-bottom: 22px;
+    padding: 9px 18px;
+    background: var(--primary, #18a689);
+    border-radius: 30px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.services-49-title {
+    margin: 0 0 22px;
+    color: var(--text, #222222);
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.services-49-text {
+    max-width: 650px;
+    margin: auto;
+    color: var(--text, #666666);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.services-49-row {
+    position: relative;
+    z-index: 2;
+    margin-top: 60px;
+}
+
+.services-49-card {
+    min-height: 255px;
+    margin-bottom: 30px;
+    padding: 40px 32px;
+    border-radius: 24px;
+    transition: all .35s ease;
+}
+
+.services-49-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 65px rgba(24, 166, 137, .18);
+}
+
+.services-49-light {
+    background: #fff;
+    border: 1px solid var(--border, #e4f3ef);
+    box-shadow: 0 18px 45px rgba(24, 166, 137, .08);
+}
+
+.services-49-light:hover {
+    border-color: var(--primary, #18a689);
+}
+
+.services-49-dark {
+    background: linear-gradient(135deg, var(--primary, #18a689), var(--secondary, #13806a));
+    color: #fff;
+    box-shadow: 0 22px 55px rgba(24, 166, 137, .28);
+}
+
+.services-49-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 28px;
+    background: var(--light, #e8f8f4);
+    border-radius: 18px;
+    color: var(--primary, #18a689);
+    font-size: 28px;
+    transition: all .35s ease;
+}
+
+.services-49-card:hover .services-49-icon {
+    transform: scale(1.08);
+}
+
+.services-49-dark .services-49-icon {
+    background: rgba(255, 255, 255, .15);
+    color: #fff;
+}
+
+.services-49-card h4 {
+    margin: 0 0 18px;
+    color: var(--text, #222222);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.services-49-dark h4 {
+    color: #fff;
+}
+
+.services-49-card p {
+    margin: 0;
+    color: var(--text, #666666);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.services-49-dark p {
+    color: rgba(255, 255, 255, .90);
+}
+
+@media(max-width:991px) {
+
+    .services-49 {
+        padding: 70px 0;
+    }
+
+    .services-49-wrapper {
+        padding: 70px 35px 35px;
+    }
+
+    .services-49-title {
+        font-size: 36px;
+    }
+
+    .services-49-card {
+        min-height: auto;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .services-49 {
+        padding: 60px 0;
+    }
+
+    .services-49-wrapper {
+        padding: 60px 25px 25px;
+        border-radius: 25px;
+    }
+
+    .services-49-title {
+        font-size: 30px;
+    }
+
+    .services-49-text {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .services-49-card {
+        padding: 35px 25px;
+        text-align: center;
+    }
+
+    .services-49-icon {
+        margin: 0 auto 25px;
+    }
+
+    .services-49-card h4 {
+        font-size: 22px;
+    }
+
+}

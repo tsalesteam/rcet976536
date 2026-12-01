@@ -1,0 +1,384 @@
+.home-37 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 680px;
+    padding: 90px 0;
+    overflow: hidden;
+    background-color: var(--bg, #fff);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--text, #222);
+    font-family: "Poppins", sans-serif;
+}
+
+.home-37 *,
+.home-37 *::before,
+.home-37 *::after {
+    box-sizing: border-box;
+}
+
+.home-37-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, .94) 0%,
+        rgba(255, 255, 255, .86) 40%,
+        rgba(255, 255, 255, .28) 72%,
+        rgba(255, 255, 255, .05) 100%
+    );
+}
+
+.home-37-hero-wrapper {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+}
+
+.home-37-row {
+    display: flex;
+    align-items: center;
+}
+
+.home-37-content-column {
+    display: flex;
+    align-items: center;
+}
+
+.home-37-content {
+    width: 100%;
+    max-width: 650px;
+    padding: 25px 0;
+}
+
+.home-37-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 20px;
+    color: var(--primary, #88c046);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.home-37-subtitle i {
+    font-size: 20px;
+}
+
+.home-37-title {
+    max-width: 650px;
+    margin: 0 0 23px;
+    color: var(--text, #222);
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+}
+
+.home-37-title span {
+    display: block;
+    color: var(--primary, #88c046);
+}
+
+.home-37-text {
+    max-width: 550px;
+    margin: 0 0 32px;
+    color: var(--secondary, #555);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.home-37-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 13px;
+}
+
+.home-37-buttons .home-37-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 170px;
+    min-height: 52px;
+    padding: 13px 25px;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .6px;
+    line-height: 1;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.home-37-buttons .home-37-btn i {
+    font-size: 18px;
+    line-height: 1;
+    transition: transform .35s ease;
+}
+
+.home-37-btn-green {
+    background: var(--primary, #88c046);
+    color: var(--light, #fff);
+    box-shadow: 0 12px 28px rgba(136, 192, 70, .2);
+}
+
+.home-37-btn-green:hover {
+    background: var(--secondary, #111);
+    color: var(--light, #fff);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .16);
+}
+
+.home-37-btn-green:hover i {
+    transform: translateX(4px);
+}
+
+.home-37-btn-black {
+    border-color: rgba(0, 0, 0, .15) !important;
+    background: rgba(255, 255, 255, .55);
+    color: var(--text, #222);
+    backdrop-filter: blur(8px);
+}
+
+.home-37-btn-black:hover {
+    border-color: var(--secondary, #111) !important;
+    background: var(--secondary, #111);
+    color: var(--light, #fff);
+    transform: translateY(-3px);
+}
+
+.home-37-trust {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin-top: 38px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(0, 0, 0, .1);
+}
+
+.home-37-trust-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--secondary, #555);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.home-37-trust-item i {
+    color: var(--primary, #88c046);
+    font-size: 18px;
+}
+
+.home-37-decor {
+    position: absolute;
+    z-index: 2;
+    border: 1px solid rgba(136, 192, 70, .2);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.home-37-decor-one {
+    right: 8%;
+    bottom: -110px;
+    width: 260px;
+    height: 260px;
+}
+
+.home-37-decor-two {
+    top: 12%;
+    right: 38%;
+    width: 55px;
+    height: 55px;
+}
+
+@media (max-width: 1199px) {
+    .home-37 {
+        min-height: 620px;
+        padding: 80px 0;
+    }
+
+    .home-37-title {
+        font-size: 50px;
+    }
+
+    .home-37-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, .95) 0%,
+            rgba(255, 255, 255, .84) 50%,
+            rgba(255, 255, 255, .22) 100%
+        );
+    }
+}
+
+@media (max-width: 991px) {
+    .home-37 {
+        min-height: 560px;
+        padding: 70px 0;
+        background-position: center;
+    }
+
+    .home-37-content {
+        max-width: 620px;
+    }
+
+    .home-37-title {
+        font-size: 43px;
+    }
+
+    .home-37-text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .home-37-trust {
+        gap: 18px;
+    }
+
+    .home-37-trust-item {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-37 {
+        min-height: auto;
+        padding: 65px 15px;
+        background-position: center;
+        text-align: center;
+    }
+
+    .home-37-overlay {
+        background: rgba(255, 255, 255, .93);
+    }
+
+    .home-37-row {
+        display: block;
+    }
+
+    .home-37-content-column {
+        display: block;
+    }
+
+    .home-37-content {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .home-37-subtitle {
+        justify-content: center;
+        margin-bottom: 17px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .home-37-title {
+        margin-bottom: 19px;
+        font-size: 34px;
+        line-height: 1.18;
+        letter-spacing: -.8px;
+    }
+
+    .home-37-title span {
+        display: inline;
+    }
+
+    .home-37-text {
+        max-width: 500px;
+        margin-right: auto;
+        margin-bottom: 27px;
+        margin-left: auto;
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .home-37-buttons {
+        justify-content: center;
+    }
+
+    .home-37-buttons .home-37-btn {
+        min-width: 160px;
+    }
+
+    .home-37-trust {
+        justify-content: center;
+        gap: 15px;
+        margin-top: 32px;
+    }
+
+    .home-37-decor-one {
+        right: -80px;
+        bottom: -90px;
+        width: 200px;
+        height: 200px;
+    }
+
+    .home-37-decor-two {
+        top: 8%;
+        right: 10%;
+        width: 35px;
+        height: 35px;
+    }
+}
+
+@media (max-width: 575px) {
+    .home-37 {
+        padding: 55px 15px;
+    }
+
+    .home-37-title {
+        font-size: 29px;
+    }
+
+    .home-37-text {
+        font-size: 12px;
+    }
+
+    .home-37-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .home-37-buttons .home-37-btn {
+        width: 100%;
+        max-width: 290px;
+    }
+
+    .home-37-trust {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 11px;
+        justify-items: center;
+    }
+
+    .home-37-trust-item {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .home-37 {
+        padding: 48px 12px;
+    }
+
+    .home-37-title {
+        font-size: 26px;
+    }
+
+    .home-37-eyebrow {
+        font-size: 9px;
+    }
+}

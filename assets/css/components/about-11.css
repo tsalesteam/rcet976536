@@ -1,0 +1,288 @@
+
+.about-11 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-11 * {
+    box-sizing: border-box;
+}
+
+.about-11 .about-11-pricing-header {
+    max-width: 680px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.about-11 .about-11-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 10px;
+    color: var(--primary, #7c8673);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.about-11 .about-11-eyebrow i {
+    font-size: 16px;
+}
+
+.about-11 .about-11-title {
+    margin: 0 0 12px;
+    color: var(--text, #222);
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.about-11 .about-11-title span,
+.about-11 .about-11-plan-title span {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.about-11 .about-11-title span {
+    color: var(--primary, #7c8673);
+}
+
+.about-11 .about-11-description {
+    max-width: 620px;
+    margin: 0 auto;
+    color: #707070;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-11 .about-11-pricing-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.about-11 .about-11-image {
+    display: block;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+}
+
+.about-11 .about-11-pricing-box-wrapper {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    width: 380px;
+    max-width: calc(100% - 60px);
+}
+
+.about-11 .about-11-pricing-box {
+    padding: 32px;
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 20px;
+    background: var(--primary, #7c8673);
+    color: #fff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .18);
+}
+
+.about-11 .about-11-plan-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 9px;
+    color: rgba(255, 255, 255, .7);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.about-11 .about-11-plan-label i {
+    font-size: 14px;
+}
+
+.about-11 .about-11-plan-title {
+    margin: 0 0 10px;
+    color: #fff;
+    font-size: 27px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.about-11 .about-11-plan-title span {
+    color: rgba(255, 255, 255, .85);
+}
+
+.about-11 .about-11-price {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.about-11 .about-11-price small {
+    color: rgba(255, 255, 255, .65);
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.about-11 .about-11-plan-description {
+    margin: 0 0 20px;
+    color: rgba(255, 255, 255, .78);
+    font-size: 11px;
+    line-height: 1.75;
+}
+
+.about-11 .about-11-features {
+    margin: 0 0 23px;
+    padding: 0;
+    list-style: none;
+}
+
+.about-11 .about-11-features li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.about-11 .about-11-features li:last-child {
+    margin-bottom: 0;
+}
+
+.about-11 .about-11-features li i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .14);
+    color: #fff;
+    font-size: 12px;
+}
+
+.about-11 .about-11-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 42px;
+    padding: 0 19px;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--primary, #7c8673);
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.about-11 .about-11-button i {
+    font-size: 15px;
+    transition: transform .25s ease;
+}
+
+.about-11 .about-11-button:hover {
+    background: var(--light, #f5f7fa);
+    color: var(--secondary, #5d6558);
+    transform: translateY(-2px);
+}
+
+.about-11 .about-11-button:hover i {
+    transform: translateX(3px);
+}
+
+@media (max-width: 991px) {
+    .about-11 {
+        padding: 70px 0;
+    }
+
+    .about-11 .about-11-title {
+        font-size: 35px;
+    }
+
+    .about-11 .about-11-image {
+        height: 500px;
+    }
+
+    .about-11 .about-11-pricing-box-wrapper {
+        right: 20px;
+        bottom: 20px;
+        width: 350px;
+        max-width: calc(100% - 40px);
+    }
+
+    .about-11 .about-11-pricing-box {
+        padding: 27px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-11 {
+        padding: 60px 0;
+    }
+
+    .about-11 .about-11-pricing-header {
+        margin-bottom: 35px;
+    }
+
+    .about-11 .about-11-title {
+        font-size: 30px;
+    }
+
+    .about-11 .about-11-description {
+        font-size: 12px;
+    }
+
+    .about-11 .about-11-pricing-image {
+        overflow: visible;
+    }
+
+    .about-11 .about-11-image {
+        height: 300px;
+        border-radius: 18px;
+    }
+
+    .about-11 .about-11-pricing-box-wrapper {
+        position: static;
+        width: 100%;
+        max-width: none;
+        margin-top: 18px;
+    }
+
+    .about-11 .about-11-pricing-box {
+        padding: 25px 22px;
+        border-radius: 18px;
+    }
+
+    .about-11 .about-11-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-11 {
+        padding: 50px 0;
+    }
+
+    .about-11 .about-11-title {
+        font-size: 27px;
+    }
+
+    .about-11 .about-11-plan-title {
+        font-size: 24px;
+    }
+
+    .about-11 .about-11-price {
+        font-size: 29px;
+    }
+}

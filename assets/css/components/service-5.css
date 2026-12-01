@@ -1,0 +1,408 @@
+.service-5.section-wrapper {
+    position: relative;
+    padding: 90px 20px;
+    overflow: hidden;
+    background: var(--bg, #f7f5f1);
+    color: var(--text, #172532);
+    font-family: "Poppins", sans-serif;
+}
+
+.service-5.section-wrapper::before {
+    content: "";
+    position: absolute;
+    top: -170px;
+    right: -150px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(174, 154, 100, .16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.service-5.section-wrapper::after {
+    content: "";
+    position: absolute;
+    bottom: -200px;
+    left: -170px;
+    width: 390px;
+    height: 390px;
+    border: 1px solid rgba(23, 37, 50, .07);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.service-5.section-wrapper * {
+    box-sizing: border-box;
+}
+
+.service-5 .container {
+    position: relative;
+    z-index: 2;
+}
+
+.service-5-main-row {
+    display: flex;
+    align-items: stretch;
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+.service-5-intro-column {
+    display: flex;
+    padding-left: 12px;
+    padding-right: 35px;
+}
+
+.service-5-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.service-5-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    gap: 9px;
+    margin-bottom: 14px;
+    color: var(--accent, #ae9a64);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+
+.service-5-eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: var(--accent, #ae9a64);
+}
+
+.service-5 .service-title {
+    margin: 0 0 18px;
+    color: var(--text, #172532);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.7px;
+}
+
+.service-5 .service-subtitle {
+    max-width: 330px;
+    margin: 0 0 28px;
+    color: var(--secondary, #6b6b6b);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.service-5 .custom-link {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 9px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--accent, #ae9a64);
+    color: var(--primary, #172532);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.service-5 .custom-link i {
+    color: var(--accent, #ae9a64);
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.service-5 .custom-link:hover {
+    border-color: var(--primary, #172532);
+    color: var(--accent, #ae9a64);
+    text-decoration: none;
+}
+
+.service-5 .custom-link:hover i {
+    transform: translateX(4px);
+}
+
+.service-5-cards-column {
+    display: flex;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.service-5-cards-row {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.service-5-card-column {
+    display: flex;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.service-5 .service-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border, #e4dfd7);
+    border-radius: 18px;
+    background: var(--light, #fff);
+    box-shadow: 0 15px 40px rgba(23, 37, 50, .07);
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+
+.service-5 .service-box:hover {
+    border-color: var(--accent, #ae9a64);
+    transform: translateY(-8px);
+    box-shadow: 0 25px 55px rgba(23, 37, 50, .12);
+}
+
+.service-5 .service-image {
+    position: relative;
+    height: 215px;
+    overflow: hidden;
+    background: var(--secondary, #6b6b6b);
+}
+
+.service-5 .service-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(23, 37, 50, .35), transparent 55%);
+    pointer-events: none;
+}
+
+.service-5 .service-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s ease;
+}
+
+.service-5 .service-box:hover img {
+    transform: scale(1.07);
+}
+
+.service-5 .service-number {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255, 255, 255, .45);
+    border-radius: 50%;
+    background: rgba(23, 37, 50, .75);
+    color: var(--light, #fff);
+    font-size: 11px;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+}
+
+.service-5 .service-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px 23px 25px;
+}
+
+.service-5 .service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 17px;
+    border: 1px solid var(--border, #e4dfd7);
+    border-radius: 11px;
+    background: var(--bg, #f7f5f1);
+    color: var(--accent, #ae9a64);
+    font-size: 19px;
+    transition: all .3s ease;
+}
+
+.service-5 .service-box:hover .service-icon {
+    border-color: var(--accent, #ae9a64);
+    background: var(--accent, #ae9a64);
+    color: var(--light, #fff);
+}
+
+.service-5 .service-heading {
+    min-height: 31px;
+    margin: 0 0 10px;
+    color: var(--text, #172532);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.service-5 .service-description {
+    min-height: 72px;
+    margin: 0 0 20px;
+    color: var(--secondary, #6b6b6b);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.service-5 .read-more {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 7px;
+    margin-top: auto;
+    color: var(--primary, #172532);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+
+.service-5 .read-more i {
+    color: var(--accent, #ae9a64);
+    font-size: 16px;
+    transition: transform .3s ease;
+}
+
+.service-5 .read-more:hover {
+    color: var(--accent, #ae9a64);
+    text-decoration: none;
+}
+
+.service-5 .read-more:hover i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 1199px) {
+    .service-5 .service-title {
+        font-size: 38px;
+    }
+
+    .service-5 .service-image {
+        height: 195px;
+    }
+
+    .service-5 .service-content {
+        padding: 22px 18px 23px;
+    }
+}
+
+@media (max-width: 991px) {
+    .service-5.section-wrapper {
+        padding: 75px 20px;
+    }
+
+    .service-5-main-row {
+        display: block;
+    }
+
+    .service-5-intro-column,
+    .service-5-cards-column {
+        display: block;
+        width: 100%;
+    }
+
+    .service-5-intro-column {
+        padding-right: 12px;
+    }
+
+    .service-5-intro {
+        padding: 0 0 40px;
+    }
+
+    .service-5 .service-subtitle {
+        max-width: 600px;
+    }
+
+    .service-5-cards-row {
+        display: flex;
+    }
+
+    .service-5 .service-image {
+        height: 210px;
+    }
+}
+
+@media (max-width: 767px) {
+    .service-5.section-wrapper {
+        padding: 60px 15px;
+    }
+
+    .service-5-intro {
+        padding-bottom: 35px;
+    }
+
+    .service-5 .service-title {
+        font-size: 31px;
+        line-height: 1.25;
+    }
+
+    .service-5 .service-subtitle {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .service-5-cards-row {
+        display: block;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .service-5-card-column {
+        display: block;
+        width: 100%;
+        margin-bottom: 20px;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .service-5 .service-box {
+        border-radius: 16px;
+    }
+
+    .service-5 .service-image {
+        height: 230px;
+    }
+
+    .service-5 .service-content {
+        padding: 22px 20px 24px;
+    }
+
+    .service-5 .service-heading {
+        font-size: 20px;
+    }
+
+    .service-5 .service-description {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-5.section-wrapper {
+        padding: 50px 12px;
+    }
+
+    .service-5 .service-title {
+        font-size: 28px;
+    }
+
+    .service-5 .service-image {
+        height: 210px;
+    }
+}

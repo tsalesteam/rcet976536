@@ -1,0 +1,382 @@
+
+.contact-29 {
+    padding: 80px 0;
+    background: var(--bg, #fff);
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-29 *,
+.contact-29 *::before,
+.contact-29 *::after {
+    box-sizing: border-box;
+}
+
+.contact-29 .container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.contact-29 .contact-29-wrapper {
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: 25px;
+    align-items: stretch;
+    margin-bottom: 30px;
+}
+
+.contact-29 .contact-29-info,
+.contact-29 .contact-29-form-box {
+    border: 1px solid var(--border, #e6e6e6);
+    border-radius: 18px;
+    background: var(--bg, #fff);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .05);
+}
+
+.contact-29 .contact-29-info {
+    padding: 38px;
+}
+
+.contact-29 .contact-29-tag,
+.contact-29 .contact-29-form-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: fit-content;
+    color: var(--primary, #b99342);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.contact-29 .contact-29-tag {
+    margin-bottom: 16px;
+}
+
+.contact-29 .contact-29-tag i,
+.contact-29 .contact-29-form-tag i {
+    font-size: 16px;
+}
+
+.contact-29 .contact-29-title {
+    margin: 0 0 15px;
+    color: var(--text, #222);
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.contact-29 .contact-29-description {
+    margin: 0 0 28px;
+    color: var(--text, #666);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-29 .contact-29-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-29 .contact-29-item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    align-items: center;
+    gap: 12px;
+    min-height: 70px;
+    padding: 10px;
+    border: 1px solid var(--border, #e9e9e9);
+    border-radius: 10px;
+    background: var(--light, #f7f7f7);
+    transition: .3s ease;
+}
+
+.contact-29 .contact-29-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .06);
+}
+
+.contact-29 .contact-29-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--bg, #fff);
+    color: var(--primary, #b99342);
+    font-size: 18px;
+    transition: .3s ease;
+}
+
+.contact-29 .contact-29-item:hover .contact-29-icon {
+    background: var(--primary, #b99342);
+    color: var(--light, #fff);
+}
+
+.contact-29 .contact-29-item span {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text, #888);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.contact-29 .contact-29-item h5 {
+    margin: 0;
+    color: var(--text, #333);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.contact-29 .contact-29-form-box {
+    padding: 38px 42px;
+}
+
+.contact-29 .contact-29-form-tag {
+    margin-bottom: 10px;
+}
+
+.contact-29 .contact-29-form-title {
+    margin: 0 0 7px;
+    color: var(--text, #222);
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.contact-29 .contact-29-form-description {
+    margin: 0 0 25px;
+    color: var(--text, #777);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.contact-29 .contact-29-form {
+    width: 100%;
+}
+
+.contact-29 .contact-29-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.contact-29 .contact-29-field {
+    margin-bottom: 16px;
+}
+
+.contact-29 .contact-29-field label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 7px;
+    color: var(--text, #444);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .3px;
+}
+
+.contact-29 .contact-29-field label i {
+    color: var(--primary, #b99342);
+    font-size: 14px;
+}
+
+.contact-29 .contact-29-field input,
+.contact-29 .contact-29-field select,
+.contact-29 .contact-29-field textarea {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--border, #e2e2e2);
+    border-radius: 8px;
+    background: var(--light, #fafafa);
+    color: var(--text, #333);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    outline: none;
+    transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.contact-29 .contact-29-field input,
+.contact-29 .contact-29-field select {
+    height: 48px;
+    padding: 10px 14px;
+}
+
+.contact-29 .contact-29-field textarea {
+    height: 115px;
+    padding: 12px 14px;
+    resize: none;
+}
+
+.contact-29 .contact-29-field input::placeholder,
+.contact-29 .contact-29-field textarea::placeholder {
+    color: var(--text, #999);
+    opacity: .7;
+}
+
+.contact-29 .contact-29-field input:focus,
+.contact-29 .contact-29-field select:focus,
+.contact-29 .contact-29-field textarea:focus {
+    border-color: var(--primary, #b99342);
+    box-shadow: 0 0 0 3px rgba(185, 147, 66, .08);
+}
+
+.contact-29 .contact-29-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 145px;
+    padding: 13px 23px;
+    border: 1px solid var(--primary, #b99342);
+    border-radius: 8px;
+    background: var(--primary, #b99342);
+    color: var(--light, #fff);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    transition: .3s ease;
+}
+
+.contact-29 .contact-29-btn i {
+    font-size: 16px;
+    transition: transform .3s ease;
+}
+
+.contact-29 .contact-29-btn:hover {
+    background: var(--secondary, #9d7b35);
+    border-color: var(--secondary, #9d7b35);
+    color: var(--light, #fff);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+}
+
+.contact-29 .contact-29-btn:hover i {
+    transform: translateX(4px);
+}
+
+.contact-29 .form-message {
+    margin: 10px 0 0;
+    color: var(--text, #666);
+    font-size: 11px;
+}
+
+.contact-29 .contact-29-map {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border, #e6e6e6);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .06);
+}
+
+.contact-29 .contact-29-map iframe {
+    display: block;
+    width: 100%;
+    height: 380px;
+    border: 0;
+}
+
+@media (max-width: 991px) {
+    .contact-29 {
+        padding: 70px 0;
+    }
+
+    .contact-29 .contact-29-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-29 .contact-29-info {
+        padding: 35px;
+    }
+
+    .contact-29 .contact-29-title {
+        font-size: 34px;
+    }
+
+    .contact-29 .contact-29-map iframe {
+        height: 350px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-29 {
+        padding: 55px 0;
+    }
+
+    .contact-29 .container {
+        padding: 0 10px;
+    }
+
+    .contact-29 .contact-29-info,
+    .contact-29 .contact-29-form-box {
+        padding: 28px 22px;
+        border-radius: 14px;
+    }
+
+    .contact-29 .contact-29-title {
+        font-size: 29px;
+    }
+
+    .contact-29 .contact-29-description {
+        font-size: 12px;
+    }
+
+    .contact-29 .contact-29-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-29 .contact-29-form-title {
+        font-size: 23px;
+    }
+
+    .contact-29 .contact-29-btn {
+        width: 100%;
+    }
+
+    .contact-29 .contact-29-map {
+        border-radius: 14px;
+    }
+
+    .contact-29 .contact-29-map iframe {
+        height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-29 .contact-29-info,
+    .contact-29 .contact-29-form-box {
+        padding: 24px 18px;
+    }
+
+    .contact-29 .contact-29-title {
+        font-size: 27px;
+    }
+
+    .contact-29 .contact-29-item {
+        grid-template-columns: 40px 1fr;
+    }
+
+    .contact-29 .contact-29-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-29 .contact-29-item h5 {
+        font-size: 11px;
+    }
+
+    .contact-29 .contact-29-map iframe {
+        height: 250px;
+    }
+}

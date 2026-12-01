@@ -1,0 +1,138 @@
+/* home-82 */
+.home-82 {
+    padding: 80px 0;
+    background: var(--light, #fff);
+}
+
+.home-82 * {
+    font-family: "Poppins", sans-serif;
+}
+
+.home-82-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.home-82-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    flex: 1;
+    min-height: 350px;
+    margin: 10px;
+    overflow: hidden;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    cursor: pointer;
+    transition: all .5s ease;
+}
+
+.home-82-card:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, .75), rgba(0, 0, 0, .15), rgba(0, 0, 0, 0));
+    transition: all .5s ease;
+}
+
+.home-82-card:hover:before {
+    background: linear-gradient(to top, rgba(0, 0, 0, .82), rgba(0, 0, 0, .25), rgba(0, 0, 0, 0));
+}
+
+.home-82-card.expanded {
+    flex: 2;
+}
+
+.home-82-card:not(.expanded) {
+    flex: 1;
+    opacity: .82;
+}
+
+.home-82-content {
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+}
+
+.home-82-title {
+    margin: 0 0 15px;
+    color: #fff;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.home-82-text {
+    max-height: 0;
+    overflow: hidden;
+    color: rgba(255, 255, 255, .92);
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0;
+    transition: max-height .6s ease, opacity .6s ease;
+}
+
+.home-82-card.expanded .home-82-text {
+    max-height: 220px;
+    opacity: 1;
+}
+
+.home-82-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 24px;
+    border-radius: 50px;
+    background: var(--primary, #c87b05);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.home-82-btn:hover {
+    background: var(--secondary, #9d4edd);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media(max-width:991px) {
+
+    .home-82 {
+        padding: 70px 0;
+    }
+
+    .home-82-title {
+        font-size: 36px;
+    }
+
+}
+
+@media(max-width:767px) {
+
+    .home-82 {
+        padding: 60px 0;
+    }
+
+    .home-82-row {
+        flex-direction: column;
+    }
+
+    .home-82-card {
+        flex: 1 !important;
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .home-82-title {
+        font-size: 30px;
+    }
+
+    .home-82-content {
+        padding: 25px 20px;
+    }
+
+}

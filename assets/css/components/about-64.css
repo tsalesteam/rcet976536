@@ -1,0 +1,263 @@
+.about-64 {
+    margin: 0;
+    padding: 0;
+    background: var(--secondary, #114642);
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.about-64 * {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+.about-64-container {
+    width: 100%;
+    padding: 0;
+}
+
+.about-64 .row {
+    display: flex;
+    align-items: stretch;
+    margin: 0;
+}
+
+.about-64-left,
+.about-64-right {
+    width: 50%;
+    padding: 0;
+}
+
+.about-64-left {
+    display: flex;
+    min-height: 540px;
+}
+
+.about-64-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 540px;
+    overflow: hidden;
+}
+
+.about-64-main-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 540px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .6s ease;
+}
+
+.about-64-img-wrapper:hover .about-64-main-img {
+    transform: scale(1.04);
+}
+
+.about-64-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 7%;
+    background: var(--secondary, #114642);
+    color: #fff;
+}
+
+.about-64-content {
+    width: 100%;
+    max-width: 570px;
+}
+
+.about-64-title {
+    margin: 0 0 24px;
+    color: var(--accent, #f1a760);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.5px;
+}
+
+.about-64-text {
+    margin: 0 0 18px;
+    color: rgba(255, 255, 255, .78);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.85;
+}
+
+.about-64-text:last-of-type {
+    margin-bottom: 30px;
+}
+
+.about-64-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 12px 28px;
+    border: 1px solid var(--accent, #f1a760);
+    border-radius: 50px;
+    background: var(--accent, #f1a760);
+    color: var(--text, #000);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition: all .35s ease;
+}
+
+.about-64-btn i {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1;
+}
+
+.about-64-btn:hover {
+    border-color: #ffc58e;
+    background: #ffc58e;
+    color: var(--text, #000);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .2);
+}
+
+@media (max-width: 1199px) {
+    .about-64-left,
+    .about-64-right {
+        width: 50%;
+    }
+
+    .about-64-left,
+    .about-64-img-wrapper,
+    .about-64-main-img {
+        min-height: 500px;
+    }
+
+    .about-64-right {
+        padding: 60px 5%;
+    }
+
+    .about-64-content {
+        max-width: 520px;
+    }
+
+    .about-64-title {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-64-left,
+    .about-64-right {
+        width: 50%;
+    }
+
+    .about-64-left,
+    .about-64-img-wrapper,
+    .about-64-main-img {
+        min-height: 470px;
+    }
+
+    .about-64-right {
+        padding: 45px 35px;
+    }
+
+    .about-64-title {
+        margin-bottom: 20px;
+        font-size: 34px;
+    }
+
+    .about-64-text {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .about-64-text:last-of-type {
+        margin-bottom: 25px;
+    }
+
+    .about-64-btn {
+        min-height: 46px;
+        padding: 11px 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-64 .row {
+        display: block;
+    }
+
+    .about-64-left,
+    .about-64-right {
+        width: 100%;
+    }
+
+    .about-64-left {
+        min-height: 0;
+    }
+
+    .about-64-img-wrapper {
+        min-height: 360px;
+        height: 360px;
+    }
+
+    .about-64-main-img {
+        min-height: 360px;
+        height: 360px;
+    }
+
+    .about-64-right {
+        padding: 55px 25px 60px;
+        text-align: center;
+    }
+
+    .about-64-content {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .about-64-title {
+        margin-bottom: 18px;
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .about-64-text {
+        margin-bottom: 16px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .about-64-text:last-of-type {
+        margin-bottom: 27px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-64-img-wrapper,
+    .about-64-main-img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .about-64-right {
+        padding: 45px 20px 50px;
+    }
+
+    .about-64-title {
+        font-size: 27px;
+    }
+
+    .about-64-text {
+        font-size: 13.5px;
+        line-height: 1.75;
+    }
+
+    .about-64-btn {
+        width: auto;
+        min-height: 46px;
+        padding: 11px 23px;
+        font-size: 13px;
+    }
+}
